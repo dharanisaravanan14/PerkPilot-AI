@@ -28,3 +28,5 @@ frontend/.vite/
 Thumbs.db
 # Large raw dataset
 data/raw/credit_card_transactions.csv
+# Large processed dataset
+data/processed/processed_transactions.csv
