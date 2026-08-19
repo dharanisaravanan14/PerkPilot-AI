@@ -1,0 +1,984 @@
+cc_num,first,last,total_spend,total_eligible_benefit,total_benefit_used,total_unclaimed_benefit,transaction_count,opportunity_score,priority,recommendation
+4908846471916297,Lauren,Torres,290478.49,10368.63,4997.8,5370.83,3039,100.0,HIGH,"You have ₹5,370.83 in unused benefits. Consider using your available benefits before they go unused."
+2712209726293386,Jenna,Brooks,277085.65,9750.43,4722.39,5028.04,3064,100.0,HIGH,"You have ₹5,028.04 in unused benefits. Consider using your available benefits before they go unused."
+6011367958204270,Tammy,Ayers,296436.73,10162.09,4760.85,5401.24,3110,100.0,HIGH,"You have ₹5,401.24 in unused benefits. Consider using your available benefits before they go unused."
+180048185037117,Mary,Wall,274019.88,9600.83,4656.81,4944.02,3080,99.22,HIGH,"You have ₹4,944.02 in unused benefits. Consider using your available benefits before they go unused."
+4836998673805450,Susan,Hardy,275930.63,9482.87,4560.16,4922.71,3027,98.92,HIGH,"You have ₹4,922.71 in unused benefits. Consider using your available benefits before they go unused."
+6011438889172900,Allison,Allen,284013.5,9711.26,4799.7,4911.56,3106,98.76,HIGH,"You have ₹4,911.56 in unused benefits. Consider using your available benefits before they go unused."
+3521417320836166,Angela,Hodges,270698.48,9281.22,4442.95,4838.27,3032,97.74,HIGH,"You have ₹4,838.27 in unused benefits. Consider using your available benefits before they go unused."
+6011893664860915,Erin,Chavez,278325.97,9627.28,4798.61,4828.67,3090,97.6,HIGH,"You have ₹4,828.67 in unused benefits. Consider using your available benefits before they go unused."
+36722699017270,Jessica,Perez,280008.05,9664.06,4836.23,4827.83,3119,97.59,HIGH,"You have ₹4,827.83 in unused benefits. Consider using your available benefits before they go unused."
+6538891242532018,Jodi,Rodriguez,269099.47,9375.79,4667.57,4708.22,3072,95.92,HIGH,"You have ₹4,708.22 in unused benefits. Consider using your available benefits before they go unused."
+372509258176510,Kristen,Hanson,275889.68,9602.66,4899.15,4703.51,3054,95.85,HIGH,"You have ₹4,703.51 in unused benefits. Consider using your available benefits before they go unused."
+180094419304907,Sharon,Smith,272866.42,9233.1,4549.64,4683.46,3026,95.57,HIGH,"You have ₹4,683.46 in unused benefits. Consider using your available benefits before they go unused."
+3590736522064285,Kimberly,Gonzalez,273162.27,9489.82,4807.03,4682.79,3081,95.56,HIGH,"You have ₹4,682.79 in unused benefits. Consider using your available benefits before they go unused."
+344709867813900,Joanna,Hudson,273723.12,9370.66,4708.93,4661.73,3027,95.26,HIGH,"You have ₹4,661.73 in unused benefits. Consider using your available benefits before they go unused."
+6011109736646996,Rebecca,Erickson,278139.27,9444.66,4826.01,4618.65,3101,94.66,HIGH,"You have ₹4,618.65 in unused benefits. Consider using your available benefits before they go unused."
+3566094707272327,Kristina,Stewart,272468.9,9480.05,4864.25,4615.8,3034,94.62,HIGH,"You have ₹4,615.80 in unused benefits. Consider using your available benefits before they go unused."
+213141712584544,Margaret,Curtis,271661.15,9392.24,4838.79,4553.45,3046,93.75,HIGH,"You have ₹4,553.45 in unused benefits. Consider using your available benefits before they go unused."
+3551217896304745,Sara,Harris,254989.34,8863.6,4317.96,4545.64,3055,93.64,HIGH,"You have ₹4,545.64 in unused benefits. Consider using your available benefits before they go unused."
+3576431665303017,Jessica,Ward,256768.11,8861.96,4345.86,4516.1,3023,93.23,HIGH,"You have ₹4,516.10 in unused benefits. Consider using your available benefits before they go unused."
+3583635130604947,Crystal,Gamble,278042.99,9235.33,4724.15,4511.18,3026,93.16,HIGH,"You have ₹4,511.18 in unused benefits. Consider using your available benefits before they go unused."
+4939976756738216,Michelle,Johnston,258282.59,8752.76,4355.53,4397.23,3038,91.56,HIGH,"You have ₹4,397.23 in unused benefits. Consider using your available benefits before they go unused."
+4792627764422477317,Margaret,Mendez,260008.37,8863.45,4494.78,4368.67,3082,91.16,HIGH,"You have ₹4,368.67 in unused benefits. Consider using your available benefits before they go unused."
+180031190491743,Becky,Mckinney,236038.18,7995.92,3883.07,4112.85,2539,87.58,HIGH,"You have ₹4,112.85 in unused benefits. Consider using your available benefits before they go unused."
+3598215285024754,Ashley,Lopez,230738.38,8040.86,3928.28,4112.58,2577,87.58,HIGH,"You have ₹4,112.58 in unused benefits. Consider using your available benefits before they go unused."
+3586008444788268,Crystal,Fuller,238545.08,8351.4,4259.43,4091.97,2602,87.29,HIGH,"You have ₹4,091.97 in unused benefits. Consider using your available benefits before they go unused."
+4646845581490336108,Julia,Bell,237516.52,8227.06,4174.38,4052.68,2582,86.74,HIGH,"You have ₹4,052.68 in unused benefits. Consider using your available benefits before they go unused."
+4681601008538160,Tammy,Davis,225624.2,7789.99,3784.34,4005.65,2564,86.08,HIGH,"You have ₹4,005.65 in unused benefits. Consider using your available benefits before they go unused."
+30044330818990,Allison,Ayala,222480.84,7717.49,3740.65,3976.84,2524,85.68,HIGH,"You have ₹3,976.84 in unused benefits. Consider using your available benefits before they go unused."
+4223708906367574214,Adam,Riddle,203267.53,7596.21,3678.64,3917.57,2082,84.85,HIGH,"You have ₹3,917.57 in unused benefits. Consider using your available benefits before they go unused."
+346273234529002,Donna,Moreno,223440.82,7714.68,3799.89,3914.79,2599,84.81,HIGH,"You have ₹3,914.79 in unused benefits. Consider using your available benefits before they go unused."
+3531129874770000,Shelby,Mitchell,232098.45,7777.57,3870.18,3907.39,2530,84.7,HIGH,"You have ₹3,907.39 in unused benefits. Consider using your available benefits before they go unused."
+213157767990030,Tara,Campbell,240020.21,8181.36,4305.78,3875.58,2562,84.26,HIGH,"You have ₹3,875.58 in unused benefits. Consider using your available benefits before they go unused."
+6011724471098086,Ann,Lawson,223854.66,7887.79,4027.72,3860.07,2572,84.04,HIGH,"You have ₹3,860.07 in unused benefits. Consider using your available benefits before they go unused."
+4301028321766222513,Joe,Howard,204042.4,7671.03,3823.86,3847.17,2054,83.86,HIGH,"You have ₹3,847.17 in unused benefits. Consider using your available benefits before they go unused."
+3518234918950662,Barbara,Lowe,231510.73,7939.38,4137.15,3802.23,2590,83.23,HIGH,"You have ₹3,802.23 in unused benefits. Consider using your available benefits before they go unused."
+4861310130652566408,Ashley,Cruz,224708.15,7587.32,3785.8,3801.52,2524,83.22,HIGH,"You have ₹3,801.52 in unused benefits. Consider using your available benefits before they go unused."
+376028110684021,Aaron,Murray,204477.6,7719.62,3920.16,3799.46,2050,83.19,HIGH,"You have ₹3,799.46 in unused benefits. Consider using your available benefits before they go unused."
+567868110212,Dawn,Tucker,213039.8,7474.12,3705.51,3768.61,2558,82.76,HIGH,"You have ₹3,768.61 in unused benefits. Consider using your available benefits before they go unused."
+373905417449658,Sarah,Bishop,224174.34,7641.15,3880.85,3760.3,2562,82.64,HIGH,"You have ₹3,760.30 in unused benefits. Consider using your available benefits before they go unused."
+4451952084362894,Joseph,Davis,197432.96,7190.15,3432.32,3757.83,2042,82.61,HIGH,"You have ₹3,757.83 in unused benefits. Consider using your available benefits before they go unused."
+3559160581764413,Allen,Bell,199987.45,7509.42,3756.04,3753.38,2049,82.55,HIGH,"You have ₹3,753.38 in unused benefits. Consider using your available benefits before they go unused."
+30131826429364,Brianna,Foley,225139.35,7719.57,3976.63,3742.94,2587,82.4,HIGH,"You have ₹3,742.94 in unused benefits. Consider using your available benefits before they go unused."
+30551643947183,Morgan,Smith,223866.0,7478.5,3735.57,3742.93,2585,82.4,HIGH,"You have ₹3,742.93 in unused benefits. Consider using your available benefits before they go unused."
+4457732997086323466,Stanley,Mayo,197280.23,7256.03,3523.32,3732.71,2049,82.26,HIGH,"You have ₹3,732.71 in unused benefits. Consider using your available benefits before they go unused."
+36913587729122,Ana,Mccormick,215804.74,7554.01,3836.15,3717.86,2498,82.05,HIGH,"You have ₹3,717.86 in unused benefits. Consider using your available benefits before they go unused."
+213193596103206,James,Hunt,196300.0,7350.59,3633.39,3717.2,2073,82.04,HIGH,"You have ₹3,717.20 in unused benefits. Consider using your available benefits before they go unused."
+4446368897795790,Ryan,Joseph,197223.88,7195.85,3484.62,3711.23,2068,81.96,HIGH,"You have ₹3,711.23 in unused benefits. Consider using your available benefits before they go unused."
+375534208663984,Tyler,Garcia,191974.21,7283.16,3577.41,3705.75,2017,81.88,HIGH,"You have ₹3,705.75 in unused benefits. Consider using your available benefits before they go unused."
+30199621383748,Theresa,Powell,216981.43,7439.31,3747.57,3691.7400000000002,2564,81.68,HIGH,"You have ₹3,691.74 in unused benefits. Consider using your available benefits before they go unused."
+4841313716651064,Omar,Gay,199435.8,7476.35,3786.24,3690.11,2051,81.66,HIGH,"You have ₹3,690.11 in unused benefits. Consider using your available benefits before they go unused."
+370877495212014,Sarah,Clark,211302.71,7388.96,3706.95,3682.01,2572,81.55,HIGH,"You have ₹3,682.01 in unused benefits. Consider using your available benefits before they go unused."
+4683638447911,Daniel,Boyd,197587.1,7438.64,3762.84,3675.8,2051,81.46,HIGH,"You have ₹3,675.80 in unused benefits. Consider using your available benefits before they go unused."
+180011453250192,Craig,Dunn,197492.15,7286.98,3616.84,3670.14,2065,81.38,HIGH,"You have ₹3,670.14 in unused benefits. Consider using your available benefits before they go unused."
+2720012583106919,Joseph,Murray,193805.47,7163.25,3495.43,3667.82,2024,81.35,HIGH,"You have ₹3,667.82 in unused benefits. Consider using your available benefits before they go unused."
+38199021865320,Jesse,Roberts,202428.03,7349.36,3720.91,3628.45,2097,80.8,HIGH,"You have ₹3,628.45 in unused benefits. Consider using your available benefits before they go unused."
+180049032966888,Michael,Flores,192657.95,7154.52,3527.42,3627.1,2093,80.78,HIGH,"You have ₹3,627.10 in unused benefits. Consider using your available benefits before they go unused."
+3534330126107879,Jeffrey,Smith,196094.17,7365.67,3761.33,3604.34,2080,80.46,HIGH,"You have ₹3,604.34 in unused benefits. Consider using your available benefits before they go unused."
+4149238353975790,Tanner,Carroll,199199.35,7310.23,3750.18,3560.05,2074,79.84,HIGH,"You have ₹3,560.05 in unused benefits. Consider using your available benefits before they go unused."
+30428204673351,Greg,Villarreal,198108.02,7217.16,3668.2599999999998,3548.9,2033,79.68,HIGH,"You have ₹3,548.90 in unused benefits. Consider using your available benefits before they go unused."
+30026790933302,John,Peters,189228.01,7052.06,3510.6,3541.46,2035,79.58,HIGH,"You have ₹3,541.46 in unused benefits. Consider using your available benefits before they go unused."
+4855488158131690372,Jeremy,Roberson,198115.34,7345.1,3814.12,3530.98,2045,79.43,HIGH,"You have ₹3,530.98 in unused benefits. Consider using your available benefits before they go unused."
+630484879808,Ian,Patton,188061.88,6803.32,3305.68,3497.64,2003,78.97,HIGH,"You have ₹3,497.64 in unused benefits. Consider using your available benefits before they go unused."
+2252055259910912,Jason,Hernandez,184011.25,6730.79,3283.02,3447.77,2024,78.27,HIGH,"You have ₹3,447.77 in unused benefits. Consider using your available benefits before they go unused."
+30030380240193,William,Jenkins,187286.11,6865.8,3461.57,3404.23,2024,77.66,HIGH,"You have ₹3,404.23 in unused benefits. Consider using your available benefits before they go unused."
+4745996322265,Carrie,Washington,230041.75,6659.88,3270.8,3389.08,2922,77.45,HIGH,"You have ₹3,389.08 in unused benefits. Consider using your available benefits before they go unused."
+571465035400,Louis,Fisher,184945.6,6752.33,3393.13,3359.2,2009,77.03,HIGH,"You have ₹3,359.20 in unused benefits. Consider using your available benefits before they go unused."
+6506116513503136,Kimberly,Rice,193561.46,6710.73,3371.4,3339.33,2102,76.75,HIGH,"You have ₹3,339.33 in unused benefits. Consider using your available benefits before they go unused."
+5540636818935089,Kenneth,Foster,181682.84,6400.87,3064.94,3335.93,2597,76.7,HIGH,"You have ₹3,335.93 in unused benefits. Consider using your available benefits before they go unused."
+4003989662068504,Chris,White,177737.56,6146.77,2830.61,3316.16,2553,76.43,HIGH,"You have ₹3,316.16 in unused benefits. Consider using your available benefits before they go unused."
+4873783502705038,Elizabeth,Maxwell,194213.18,6628.73,3341.68,3287.05,2038,76.02,HIGH,"You have ₹3,287.05 in unused benefits. Consider using your available benefits before they go unused."
+6538441737335434,Gina,Grimes,221146.62,6478.5,3202.13,3276.37,2918,75.87,HIGH,"You have ₹3,276.37 in unused benefits. Consider using your available benefits before they go unused."
+676102124465,Natasha,Mclaughlin,187586.22,6381.1,3141.09,3240.01,2091,75.36,HIGH,"You have ₹3,240.01 in unused benefits. Consider using your available benefits before they go unused."
+342952484382519,Kayla,Jones,184162.8,6076.05,2846.12,3229.93,3090,75.22,HIGH,"You have ₹3,229.93 in unused benefits. Consider using your available benefits before they go unused."
+30074693890476,Kelsey,Richards,185726.19,6453.7699999999995,3247.92,3205.85,2057,74.88,HIGH,"You have ₹3,205.85 in unused benefits. Consider using your available benefits before they go unused."
+3577578023716568,Debbie,Hughes,187828.36,6677.17,3510.52,3166.65,2025,74.33,HIGH,"You have ₹3,166.65 in unused benefits. Consider using your available benefits before they go unused."
+30197398657930,April,Johnson,184672.54,6270.5,3179.54,3090.96,2071,73.27,HIGH,"You have ₹3,090.96 in unused benefits. Consider using your available benefits before they go unused."
+4997733566924489,Stephanie,Taylor,191617.84,6496.77,3407.82,3088.95,2062,73.25,HIGH,"You have ₹3,088.95 in unused benefits. Consider using your available benefits before they go unused."
+4514242065619750,Janet,Carpenter,180762.9,6100.29,3025.33,3074.96,2021,73.05,HIGH,"You have ₹3,074.96 in unused benefits. Consider using your available benefits before they go unused."
+4069975342931683,Kimberly,Martin,179963.32,6117.56,3063.12,3054.44,2047,72.76,HIGH,"You have ₹3,054.44 in unused benefits. Consider using your available benefits before they go unused."
+4040099974063068803,Jeffrey,Lewis,156415.83,6011.55,2972.29,3039.26,1535,72.55,HIGH,"You have ₹3,039.26 in unused benefits. Consider using your available benefits before they go unused."
+571365235126,Barbara,Taylor,191918.03,5924.01,2889.77,3034.24,3123,72.48,HIGH,"You have ₹3,034.24 in unused benefits. Consider using your available benefits before they go unused."
+4998109455173950,Mary,Pruitt,181476.8,6136.78,3110.73,3026.05,2045,72.36,HIGH,"You have ₹3,026.05 in unused benefits. Consider using your available benefits before they go unused."
+2703186189652095,Jennifer,Banks,177233.44,6078.82,3062.97,3015.85,2028,72.22,HIGH,"You have ₹3,015.85 in unused benefits. Consider using your available benefits before they go unused."
+4777065439639721,Peter,Caldwell,155379.37,5770.87,2783.14,2987.73,1566,71.83,HIGH,"You have ₹2,987.73 in unused benefits. Consider using your available benefits before they go unused."
+630424987505,Jennifer,Black,179584.45,5749.67,2774.02,2975.65,3099,71.66,HIGH,"You have ₹2,975.65 in unused benefits. Consider using your available benefits before they go unused."
+4586810168620942,Michelle,Gregory,216379.45,5735.24,2793.35,2941.89,2918,71.19,HIGH,"You have ₹2,941.89 in unused benefits. Consider using your available benefits before they go unused."
+4642255475285942,Sabrina,Johnson,184672.82,5860.31,2923.44,2936.87,3040,71.12,HIGH,"You have ₹2,936.87 in unused benefits. Consider using your available benefits before they go unused."
+4099707841315751,James,Stephens,175029.62,5693.6,2758.91,2934.69,2619,71.09,HIGH,"You have ₹2,934.69 in unused benefits. Consider using your available benefits before they go unused."
+4979422371139333,Kelly,Zimmerman,153552.58,5673.66,2745.32,2928.34,2050,71.0,HIGH,"You have ₹2,928.34 in unused benefits. Consider using your available benefits before they go unused."
+581293083266,William,Thomas,155847.0,5762.4,2835.65,2926.75,1559,70.97,HIGH,"You have ₹2,926.75 in unused benefits. Consider using your available benefits before they go unused."
+6011652924285713,Kathryn,Smith,170856.34,5602.41,2679.65,2922.76,3045,70.92,HIGH,"You have ₹2,922.76 in unused benefits. Consider using your available benefits before they go unused."
+4512828414983801773,Monica,Cohen,172868.53,5581.58,2660.34,2921.2400000000002,3123,70.9,HIGH,"You have ₹2,921.24 in unused benefits. Consider using your available benefits before they go unused."
+3596217206093829,Sara,Ramirez,183914.73,5700.04,2785.67,2914.37,3051,70.8,HIGH,"You have ₹2,914.37 in unused benefits. Consider using your available benefits before they go unused."
+30273037698427,Andrew,Patterson,214442.24,6039.5,3154.09,2885.41,2949,70.4,HIGH,"You have ₹2,885.41 in unused benefits. Consider using your available benefits before they go unused."
+38797410705641,Andrew,Tucker,151347.42,5669.39,2785.32,2884.07,1548,70.38,HIGH,"You have ₹2,884.07 in unused benefits. Consider using your available benefits before they go unused."
+630451534402,Rachel,Daniels,190975.99,6276.61,3393.85,2882.76,3074,70.36,HIGH,"You have ₹2,882.76 in unused benefits. Consider using your available benefits before they go unused."
+345933964507467,Carol,Dillon,181391.83,5694.98,2814.4900000000002,2880.49,3077,70.33,HIGH,"You have ₹2,880.49 in unused benefits. Consider using your available benefits before they go unused."
+349612764943496,Xavier,Beltran,151215.59,5631.83,2769.0,2862.83,1516,70.08,HIGH,"You have ₹2,862.83 in unused benefits. Consider using your available benefits before they go unused."
+213112402583773,Ana,Howell,179368.37,5922.86,3066.83,2856.03,3117,69.98,MEDIUM,"You have ₹2,856.03 in unused benefits. Check your available card benefits and use them when applicable."
+3540210836308425,Steven,Yoder,147045.97,5508.77,2677.63,2831.14,1555,69.64,MEDIUM,"You have ₹2,831.14 in unused benefits. Check your available card benefits and use them when applicable."
+4613314721966,Jason,Murphy,151777.39,5613.2300000000005,2786.07,2827.16,1513,69.58,MEDIUM,"You have ₹2,827.16 in unused benefits. Check your available card benefits and use them when applicable."
+4587657402165341815,Amber,Lewis,209256.44,5682.51,2860.65,2821.86,2915,69.51,MEDIUM,"You have ₹2,821.86 in unused benefits. Check your available card benefits and use them when applicable."
+372520049757633,Lori,Ramirez,211808.75,5582.16,2762.17,2819.99,2973,69.48,MEDIUM,"You have ₹2,819.99 in unused benefits. Check your available card benefits and use them when applicable."
+4560395181594436016,Angela,Taylor,169340.86000000002,5841.76,3033.04,2808.72,1996,69.32,MEDIUM,"You have ₹2,808.72 in unused benefits. Check your available card benefits and use them when applicable."
+4809701904914,Sabrina,Nolan,170757.85,5723.34,2918.67,2804.67,2002,69.27,MEDIUM,"You have ₹2,804.67 in unused benefits. Check your available card benefits and use them when applicable."
+6011504998544485,Ashley,Whitney,165741.18,5395.29,2593.01,2802.28,3083,69.23,MEDIUM,"You have ₹2,802.28 in unused benefits. Check your available card benefits and use them when applicable."
+2475085306462014,John,Miller,148374.33,5597.47,2801.98,2795.49,1535,69.14,MEDIUM,"You have ₹2,795.49 in unused benefits. Check your available card benefits and use them when applicable."
+3511378610369890,James,Cooper,157566.0,5215.63,2421.26,2794.37,2523,69.12,MEDIUM,"You have ₹2,794.37 in unused benefits. Check your available card benefits and use them when applicable."
+2242542703101233,Samuel,Jenkins,209016.52,5562.84,2779.28,2783.56,2949,68.97,MEDIUM,"You have ₹2,783.56 in unused benefits. Check your available card benefits and use them when applicable."
+3587044315915002,Christian,Roman,148142.75,5450.21,2667.56,2782.65,1542,68.96,MEDIUM,"You have ₹2,782.65 in unused benefits. Check your available card benefits and use them when applicable."
+342319985983023,Bryan,Pugh,147164.47,5300.89,2521.83,2779.06,1542,68.91,MEDIUM,"You have ₹2,779.06 in unused benefits. Check your available card benefits and use them when applicable."
+3575789281659026,Lindsay,Wilson,177763.42,5456.38,2685.37,2771.01,3087,68.79,MEDIUM,"You have ₹2,771.01 in unused benefits. Check your available card benefits and use them when applicable."
+2264937662466770,Juan,Sherman,164891.56,5641.47,2881.14,2760.33,2558,68.64,MEDIUM,"You have ₹2,760.33 in unused benefits. Check your available card benefits and use them when applicable."
+639023984367,Destiny,Lowe,156000.51,5123.7,2363.46,2760.24,2562,68.64,MEDIUM,"You have ₹2,760.24 in unused benefits. Check your available card benefits and use them when applicable."
+3521815216091574,Wayne,Marsh,145758.51,5448.46,2700.68,2747.78,1510,68.47,MEDIUM,"You have ₹2,747.78 in unused benefits. Check your available card benefits and use them when applicable."
+2706977570537524,David,Serrano,151299.07,5569.56,2829.02,2740.54,1557,68.37,MEDIUM,"You have ₹2,740.54 in unused benefits. Check your available card benefits and use them when applicable."
+4503101193493052864,Katherine,Tucker,143985.85,5049.26,2319.6,2729.66,1546,68.22,MEDIUM,"You have ₹2,729.66 in unused benefits. Check your available card benefits and use them when applicable."
+3561963695236764,Michael,Lee,146123.59,5323.78,2597.26,2726.52,1550,68.17,MEDIUM,"You have ₹2,726.52 in unused benefits. Check your available card benefits and use them when applicable."
+213178850083780,Shawn,King,147127.38,5329.55,2608.09,2721.46,1551,68.1,MEDIUM,"You have ₹2,721.46 in unused benefits. Check your available card benefits and use them when applicable."
+3560797065840735,Janet,Turner,170000.95,5278.65,2560.09,2718.56,3056,68.06,MEDIUM,"You have ₹2,718.56 in unused benefits. Check your available card benefits and use them when applicable."
+376445266762684,Rachel,Lowe,169807.22,5523.93,2805.05,2718.88,3061,68.06,MEDIUM,"You have ₹2,718.88 in unused benefits. Check your available card benefits and use them when applicable."
+30230540139182,Hayden,Sanders,145890.03,5331.87,2617.57,2714.3,1554,68.0,MEDIUM,"You have ₹2,714.30 in unused benefits. Check your available card benefits and use them when applicable."
+4716561796955522,Lauren,Anderson,158245.1,5139.19,2425.46,2713.73,3074,67.99,MEDIUM,"You have ₹2,713.73 in unused benefits. Check your available card benefits and use them when applicable."
+4935858973307492,Lance,Wagner,146262.88,5465.9,2760.34,2705.56,1548,67.88,MEDIUM,"You have ₹2,705.56 in unused benefits. Check your available card benefits and use them when applicable."
+4904681492230012,Lisa,Lowe,178563.56,5457.72,2771.1,2686.62,3095,67.61,MEDIUM,"You have ₹2,686.62 in unused benefits. Check your available card benefits and use them when applicable."
+30238755902988,Danielle,Yu,169032.61,5285.27,2599.95,2685.32,3071,67.59,MEDIUM,"You have ₹2,685.32 in unused benefits. Check your available card benefits and use them when applicable."
+4956828990005111019,Kenneth,Robinson,159818.53,5129.36,2494.02,2635.34,2566,66.89,MEDIUM,"You have ₹2,635.34 in unused benefits. Check your available card benefits and use them when applicable."
+4450831335606294,Donna,Davis,139625.31,4647.16,2014.53,2632.63,2038,66.86,MEDIUM,"You have ₹2,632.63 in unused benefits. Check your available card benefits and use them when applicable."
+4561546772499,Daniel,Briggs,161994.27,5256.82,2626.25,2630.57,2554,66.83,MEDIUM,"You have ₹2,630.57 in unused benefits. Check your available card benefits and use them when applicable."
+502038091380,Kurt,Peters,145935.23,5254.18,2627.31,2626.87,1574,66.78,MEDIUM,"You have ₹2,626.87 in unused benefits. Check your available card benefits and use them when applicable."
+3589255887819806,David,Miller,163202.61,5249.41,2631.74,2617.67,2519,66.65,MEDIUM,"You have ₹2,617.67 in unused benefits. Check your available card benefits and use them when applicable."
+3553629419254918,Sharon,Johnson,168068.03,5257.82,2643.53,2614.29,3088,66.6,MEDIUM,"You have ₹2,614.29 in unused benefits. Check your available card benefits and use them when applicable."
+4010002218955876,Jennifer,Bishop,149246.41,5170.22,2564.98,2605.24,1588,66.47,MEDIUM,"You have ₹2,605.24 in unused benefits. Check your available card benefits and use them when applicable."
+3535808924394848,Matthew,Myers,140027.33,5183.31,2591.54,2591.77,1528,66.28,MEDIUM,"You have ₹2,591.77 in unused benefits. Check your available card benefits and use them when applicable."
+503874407318,Andrew,Mcgee,156604.7,4876.6,2302.78,2573.82,2565,66.03,MEDIUM,"You have ₹2,573.82 in unused benefits. Check your available card benefits and use them when applicable."
+4344955088481397,Christopher,Rodgers,144130.18,5319.21,2746.79,2572.42,1525,66.01,MEDIUM,"You have ₹2,572.42 in unused benefits. Check your available card benefits and use them when applicable."
+3568736585751727,Thomas,Cross,146957.65,5377.5,2811.34,2566.16,1505,65.93,MEDIUM,"You have ₹2,566.16 in unused benefits. Check your available card benefits and use them when applicable."
+4334230547694630,Scott,Martin,143214.01,4878.5,2312.47,2566.03,2054,65.92,MEDIUM,"You have ₹2,566.03 in unused benefits. Check your available card benefits and use them when applicable."
+213156747557083,Adam,Santos,167152.2,5407.25,2859.67,2547.58,2603,65.67,MEDIUM,"You have ₹2,547.58 in unused benefits. Check your available card benefits and use them when applicable."
+3525590521269779,Scott,Fuller,152213.74,5141.39,2594.38,2547.01,2555,65.66,MEDIUM,"You have ₹2,547.01 in unused benefits. Check your available card benefits and use them when applicable."
+4464457352619,Breanna,Rodriguez,162263.25,5248.51,2703.32,2545.19,2572,65.63,MEDIUM,"You have ₹2,545.19 in unused benefits. Check your available card benefits and use them when applicable."
+4610050989831291,James,Lynch,142051.23,5130.9,2588.31,2542.59,1535,65.6,MEDIUM,"You have ₹2,542.59 in unused benefits. Check your available card benefits and use them when applicable."
+6534628260579800,Christine,Harris,163214.11,5016.43,2480.99,2535.44,3112,65.5,MEDIUM,"You have ₹2,535.44 in unused benefits. Check your available card benefits and use them when applicable."
+630423337322,Stephanie,Gill,163466.44,4973.51,2444.66,2528.85,3030,65.4,MEDIUM,"You have ₹2,528.85 in unused benefits. Check your available card benefits and use them when applicable."
+4170689372027579,Samuel,Frey,158570.9,5039.48,2511.73,2527.75,2561,65.39,MEDIUM,"You have ₹2,527.75 in unused benefits. Check your available card benefits and use them when applicable."
+3589289942931264,Paula,Estrada,157789.09,5068.92,2548.33,2520.59,2553,65.29,MEDIUM,"You have ₹2,520.59 in unused benefits. Check your available card benefits and use them when applicable."
+2720433095629877,Mark,Wood,164002.26,5051.65,2548.32,2503.33,3107,65.05,MEDIUM,"You have ₹2,503.33 in unused benefits. Check your available card benefits and use them when applicable."
+4623560839669,Vincent,Waller,138003.86,4705.45,2214.55,2490.9,2069,64.87,MEDIUM,"You have ₹2,490.90 in unused benefits. Check your available card benefits and use them when applicable."
+4906628655840914250,Charles,Moreno,145889.36,4736.38,2250.04,2486.34,2584,64.81,MEDIUM,"You have ₹2,486.34 in unused benefits. Check your available card benefits and use them when applicable."
+2229378226512508,Thomas,Hale,139530.54,5195.39,2714.0,2481.39,1544,64.74,MEDIUM,"You have ₹2,481.39 in unused benefits. Check your available card benefits and use them when applicable."
+3502088871723054,Scott,Martin,155348.79,5014.88,2535.02,2479.86,2564,64.72,MEDIUM,"You have ₹2,479.86 in unused benefits. Check your available card benefits and use them when applicable."
+377026671291680,Jackie,Davis,155522.84,4824.79,2346.31,2478.48,2530,64.7,MEDIUM,"You have ₹2,478.48 in unused benefits. Check your available card benefits and use them when applicable."
+213148039875802,Jill,Jacobs,139917.05,5160.0,2684.32,2475.68,1514,64.66,MEDIUM,"You have ₹2,475.68 in unused benefits. Check your available card benefits and use them when applicable."
+2254917871818484,Margaret,Gibson,156237.03,4978.31,2502.85,2475.46,2578,64.66,MEDIUM,"You have ₹2,475.46 in unused benefits. Check your available card benefits and use them when applicable."
+374930071163758,Daniel,Escobar,159819.61,4976.84,2511.58,2465.26,2548,64.51,MEDIUM,"You have ₹2,465.26 in unused benefits. Check your available card benefits and use them when applicable."
+3500969075198072,Kenneth,Sanchez,187818.27,4912.28,2447.02,2465.26,2458,64.51,MEDIUM,"You have ₹2,465.26 in unused benefits. Check your available card benefits and use them when applicable."
+4560004149983868183,Stacy,Villegas,141472.22,4764.51,2302.92,2461.59,1547,64.46,MEDIUM,"You have ₹2,461.59 in unused benefits. Check your available card benefits and use them when applicable."
+340951438290556,Maria,Garcia,144848.6,4955.23,2503.03,2452.2,1517,64.33,MEDIUM,"You have ₹2,452.20 in unused benefits. Check your available card benefits and use them when applicable."
+3546897637165774,Kayla,Obrien,132048.92,4604.05,2154.05,2450.0,2019,64.3,MEDIUM,"You have ₹2,450.00 in unused benefits. Check your available card benefits and use them when applicable."
+6011388901471808,Jacqueline,Marsh,134152.86,4724.6,2279.53,2445.07,2064,64.23,MEDIUM,"You have ₹2,445.07 in unused benefits. Check your available card benefits and use them when applicable."
+4536996888716062123,Nathan,Mendoza,150015.91,4860.5199999999995,2418.11,2442.41,2611,64.19,MEDIUM,"You have ₹2,442.41 in unused benefits. Check your available card benefits and use them when applicable."
+30442439074871,Linda,Sanchez,142197.15,4812.49,2371.87,2440.62,1551,64.17,MEDIUM,"You have ₹2,440.62 in unused benefits. Check your available card benefits and use them when applicable."
+581686439828,Larry,House,144016.04,4866.43,2434.5,2431.93,2552,64.05,MEDIUM,"You have ₹2,431.93 in unused benefits. Check your available card benefits and use them when applicable."
+3556613125071656,Jose,Vasquez,133290.41,4326.79,1897.52,2429.27,2556,64.01,MEDIUM,"You have ₹2,429.27 in unused benefits. Check your available card benefits and use them when applicable."
+4452366298769043,Linda,Davis,142451.15,4625.45,2196.79,2428.66,2555,64.0,MEDIUM,"You have ₹2,428.66 in unused benefits. Check your available card benefits and use them when applicable."
+6011148190095209,Terri,Bailey,140163.86,4745.35,2318.24,2427.11,1530,63.98,MEDIUM,"You have ₹2,427.11 in unused benefits. Check your available card benefits and use them when applicable."
+3545109339866548,Keith,Sanders,150914.97,4882.78,2456.11,2426.67,3113,63.97,MEDIUM,"You have ₹2,426.67 in unused benefits. Check your available card benefits and use them when applicable."
+3541160328600277,Jason,Singh,177365.62,4821.51,2399.92,2421.59,2456,63.9,MEDIUM,"You have ₹2,421.59 in unused benefits. Check your available card benefits and use them when applicable."
+4681699462969,Joseph,Gonzalez,156983.7,4786.67,2379.66,2407.01,2576,63.7,MEDIUM,"You have ₹2,407.01 in unused benefits. Check your available card benefits and use them when applicable."
+30234966027947,Matthew,Lambert,148181.73,4771.03,2365.99,2405.04,2570,63.67,MEDIUM,"You have ₹2,405.04 in unused benefits. Check your available card benefits and use them when applicable."
+4862293128558,Elizabeth,Payne,132072.19,4613.44,2210.81,2402.63,2088,63.64,MEDIUM,"You have ₹2,402.63 in unused benefits. Check your available card benefits and use them when applicable."
+6011348830550197,Samuel,Johnston,149622.25,4819.93,2419.69,2400.24,2566,63.6,MEDIUM,"You have ₹2,400.24 in unused benefits. Check your available card benefits and use them when applicable."
+4900628639996,Michael,Johnson,152881.76,5023.65,2639.01,2384.64,2568,63.38,MEDIUM,"You have ₹2,384.64 in unused benefits. Check your available card benefits and use them when applicable."
+4874017206859125,Lauren,Williams,137744.41,4791.47,2409.15,2382.32,1572,63.35,MEDIUM,"You have ₹2,382.32 in unused benefits. Check your available card benefits and use them when applicable."
+30270432095985,Lisa,Lin,164394.46,5072.64,2695.28,2377.36,3006,63.28,MEDIUM,"You have ₹2,377.36 in unused benefits. Check your available card benefits and use them when applicable."
+30135235368675,Amanda,Williams,137561.26,4712.3,2339.79,2372.51,1559,63.22,MEDIUM,"You have ₹2,372.51 in unused benefits. Check your available card benefits and use them when applicable."
+561942763351,Melissa,Brown,139910.23,4667.61,2300.85,2366.76,1563,63.13,MEDIUM,"You have ₹2,366.76 in unused benefits. Check your available card benefits and use them when applicable."
+4089096483689733451,Debra,Stark,135433.21,4576.68,2213.02,2363.66,1533,63.09,MEDIUM,"You have ₹2,363.66 in unused benefits. Check your available card benefits and use them when applicable."
+377993105397617,Nathan,Martinez,128367.81999999999,4368.83,2010.14,2358.69,2060,63.02,MEDIUM,"You have ₹2,358.69 in unused benefits. Check your available card benefits and use them when applicable."
+3595192916105588,Dustin,Roberts,151125.8,4751.68,2393.85,2357.83,2525,63.01,MEDIUM,"You have ₹2,357.83 in unused benefits. Check your available card benefits and use them when applicable."
+4634955908138648,Mackenzie,Smith,126459.16,4191.28,1833.47,2357.81,2047,63.01,MEDIUM,"You have ₹2,357.81 in unused benefits. Check your available card benefits and use them when applicable."
+4755696071492,Robert,Evans,159036.96,4850.49,2501.61,2348.88,2591,62.88,MEDIUM,"You have ₹2,348.88 in unused benefits. Check your available card benefits and use them when applicable."
+340953839692349,Tyler,Wright,146354.54,4857.15,2513.06,2344.09,2554,62.82,MEDIUM,"You have ₹2,344.09 in unused benefits. Check your available card benefits and use them when applicable."
+676372984911,Vicki,Mendoza,150208.49,4730.45,2392.28,2338.17,2574,62.73,MEDIUM,"You have ₹2,338.17 in unused benefits. Check your available card benefits and use them when applicable."
+4926376199189801,Claire,Davis,142540.64,4696.49,2372.81,2323.68,1565,62.53,MEDIUM,"You have ₹2,323.68 in unused benefits. Check your available card benefits and use them when applicable."
+4181833256558613886,Jessica,Potter,153292.77,4695.99,2373.0,2322.99,2578,62.52,MEDIUM,"You have ₹2,322.99 in unused benefits. Check your available card benefits and use them when applicable."
+4424338559877976,Denise,Barnett,133147.97,4619.03,2299.21,2319.82,2000,62.48,MEDIUM,"You have ₹2,319.82 in unused benefits. Check your available card benefits and use them when applicable."
+4584931703207308232,Amanda,Gomez,140139.33,4877.63,2560.44,2317.19,1551,62.44,MEDIUM,"You have ₹2,317.19 in unused benefits. Check your available card benefits and use them when applicable."
+180036456789979,Mackenzie,Salazar,149752.48,4752.49,2442.62,2309.87,2585,62.34,MEDIUM,"You have ₹2,309.87 in unused benefits. Check your available card benefits and use them when applicable."
+30235438713303,James,Baldwin,152727.3,4872.85,2564.06,2308.79,2551,62.32,MEDIUM,"You have ₹2,308.79 in unused benefits. Check your available card benefits and use them when applicable."
+4992346398065154184,Benjamin,Kim,139690.45,4725.96,2422.0299999999997,2303.93,2059,62.26,MEDIUM,"You have ₹2,303.93 in unused benefits. Check your available card benefits and use them when applicable."
+4328928491302401,Margaret,Ray,134821.33,4632.19,2334.24,2297.95,1549,62.17,MEDIUM,"You have ₹2,297.95 in unused benefits. Check your available card benefits and use them when applicable."
+342351256941125,Rebecca,Obrien,136179.22,4520.85,2223.74,2297.11,1555,62.16,MEDIUM,"You have ₹2,297.11 in unused benefits. Check your available card benefits and use them when applicable."
+6011329966782895,Lauren,Butler,135569.7,4692.38,2397.51,2294.87,1549,62.13,MEDIUM,"You have ₹2,294.87 in unused benefits. Check your available card benefits and use them when applicable."
+6593250708747804,Melissa,Meza,130820.25,4487.28,2193.62,2293.66,1556,62.11,MEDIUM,"You have ₹2,293.66 in unused benefits. Check your available card benefits and use them when applicable."
+3582754887089201,Terrance,Mckinney,133412.37,4553.3,2262.95,2290.35,2046,62.06,MEDIUM,"You have ₹2,290.35 in unused benefits. Check your available card benefits and use them when applicable."
+180067151859700,Karen,Ryan,138291.22,4608.25,2333.64,2274.61,1525,61.84,MEDIUM,"You have ₹2,274.61 in unused benefits. Check your available card benefits and use them when applicable."
+4005676619255478,William,Perry,142452.97,4544.47,2271.03,2273.44,2540,61.83,MEDIUM,"You have ₹2,273.44 in unused benefits. Check your available card benefits and use them when applicable."
+3524574586339330,Ashley,Cabrera,134581.52,4485.72,2213.7,2272.02,1553,61.81,MEDIUM,"You have ₹2,272.02 in unused benefits. Check your available card benefits and use them when applicable."
+4839615922685395,Phillip,Robertson,131315.6,4340.72,2069.8,2270.92,2106,61.79,MEDIUM,"You have ₹2,270.92 in unused benefits. Check your available card benefits and use them when applicable."
+3514865930894695,Christopher,Castaneda,135038.51,4450.13,2188.31,2261.82,2070,61.67,MEDIUM,"You have ₹2,261.82 in unused benefits. Check your available card benefits and use them when applicable."
+3543591270174051,Margaret,Lam,149866.54,4514.42,2263.65,2250.77,2540,61.51,MEDIUM,"You have ₹2,250.77 in unused benefits. Check your available card benefits and use them when applicable."
+4178097073221156,Jill,Flores,135962.28,4584.31,2334.33,2249.98,1538,61.5,MEDIUM,"You have ₹2,249.98 in unused benefits. Check your available card benefits and use them when applicable."
+4988304376504,William,Thompson,133746.9,4505.54,2256.4,2249.14,2052,61.49,MEDIUM,"You have ₹2,249.14 in unused benefits. Check your available card benefits and use them when applicable."
+4092452671396169678,Jeffrey,Vargas,127339.91,4271.09,2022.36,2248.73,2049,61.48,MEDIUM,"You have ₹2,248.73 in unused benefits. Check your available card benefits and use them when applicable."
+180067784565096,Mary,Juarez,132074.09,4416.78,2177.42,2239.36,2063,61.35,MEDIUM,"You have ₹2,239.36 in unused benefits. Check your available card benefits and use them when applicable."
+371226440126102,Stacy,Lambert,147286.44,4559.86,2322.72,2237.14,2534,61.32,MEDIUM,"You have ₹2,237.14 in unused benefits. Check your available card benefits and use them when applicable."
+6517217825320610,James,Reese,130736.27,4468.56,2233.29,2235.27,2083,61.29,MEDIUM,"You have ₹2,235.27 in unused benefits. Check your available card benefits and use them when applicable."
+4147608975828480,Edward,Tapia,133741.76,4509.45,2275.69,2233.76,2074,61.27,MEDIUM,"You have ₹2,233.76 in unused benefits. Check your available card benefits and use them when applicable."
+4826655832045236,Tami,Forbes,133069.28,4485.69,2255.76,2229.93,2090,61.22,MEDIUM,"You have ₹2,229.93 in unused benefits. Check your available card benefits and use them when applicable."
+4364010865167176,Gary,Martinez,142060.63,4431.62,2202.79,2228.83,3011,61.2,MEDIUM,"You have ₹2,228.83 in unused benefits. Check your available card benefits and use them when applicable."
+4302480582202074,David,Rodriguez,146741.58,4603.97,2385.67,2218.3,2559,61.06,MEDIUM,"You have ₹2,218.30 in unused benefits. Check your available card benefits and use them when applicable."
+30407675418785,Danielle,Evans,134883.93,4509.32,2297.79,2211.53,2048,60.96,MEDIUM,"You have ₹2,211.53 in unused benefits. Check your available card benefits and use them when applicable."
+6011104316292105,Valerie,Davis,139539.66,4378.32,2167.66,2210.66,2547,60.95,MEDIUM,"You have ₹2,210.66 in unused benefits. Check your available card benefits and use them when applicable."
+4586260469584,Melody,Thompson,126776.07,4304.66,2098.7,2205.96,2037,60.88,MEDIUM,"You have ₹2,205.96 in unused benefits. Check your available card benefits and use them when applicable."
+370612217861404,Amanda,Fitzgerald,131671.12,4553.36,2350.62,2202.74,1512,60.84,MEDIUM,"You have ₹2,202.74 in unused benefits. Check your available card benefits and use them when applicable."
+4430881574719618,Alicia,Morales,132577.1,4477.35,2278.04,2199.31,2037,60.79,MEDIUM,"You have ₹2,199.31 in unused benefits. Check your available card benefits and use them when applicable."
+4502539526809429801,Stephanie,Cummings,116509.3,4216.2,2019.8,2196.4,1513,60.75,MEDIUM,"You have ₹2,196.40 in unused benefits. Check your available card benefits and use them when applicable."
+4990494243023,Martin,Ford,132139.85,4459.31,2267.92,2191.39,2069,60.68,MEDIUM,"You have ₹2,191.39 in unused benefits. Check your available card benefits and use them when applicable."
+3559679414981506,Olivia,Stephenson,129606.83,4496.35,2309.31,2187.04,1528,60.62,MEDIUM,"You have ₹2,187.04 in unused benefits. Check your available card benefits and use them when applicable."
+630441765090,Susan,Washington,138146.56,4928.26,2752.38,2175.88,2023,60.46,MEDIUM,"You have ₹2,175.88 in unused benefits. Check your available card benefits and use them when applicable."
+3527536963490470,Teresa,Stein,137090.74,4339.27,2163.2,2176.07,2503,60.46,MEDIUM,"You have ₹2,176.07 in unused benefits. Check your available card benefits and use them when applicable."
+4658490815480264,Tara,Richards,130711.5,4421.69,2251.59,2170.1,2062,60.38,MEDIUM,"You have ₹2,170.10 in unused benefits. Check your available card benefits and use them when applicable."
+3560318482131952,William,Skinner,126554.37,4260.34,2090.53,2169.81,2087,60.38,MEDIUM,"You have ₹2,169.81 in unused benefits. Check your available card benefits and use them when applicable."
+374497717543058,Linda,Hurst,125721.42,4325.25,2155.23,2170.02,2041,60.38,MEDIUM,"You have ₹2,170.02 in unused benefits. Check your available card benefits and use them when applicable."
+4810839835482794272,Carolyn,Perez,137597.22,4516.45,2346.14,2170.31,2042,60.38,MEDIUM,"You have ₹2,170.31 in unused benefits. Check your available card benefits and use them when applicable."
+348789608637806,Megan,Murphy,129854.37,4284.1,2115.7,2168.4,2080,60.36,MEDIUM,"You have ₹2,168.40 in unused benefits. Check your available card benefits and use them when applicable."
+2288813824604479,Barbara,Norman,131245.12,4411.44,2243.53,2167.91,1537,60.35,MEDIUM,"You have ₹2,167.91 in unused benefits. Check your available card benefits and use them when applicable."
+4173950183554608,Stephen,Marshall,132190.09,4254.06,2091.96,2162.1,2035,60.27,MEDIUM,"You have ₹2,162.10 in unused benefits. Check your available card benefits and use them when applicable."
+4191109180926792,Jennifer,Spencer,126333.89,4395.16,2235.72,2159.44,1528,60.23,MEDIUM,"You have ₹2,159.44 in unused benefits. Check your available card benefits and use them when applicable."
+3526826139003047,Nathan,Massey,129638.95,4333.39,2175.96,2157.43,2034,60.2,MEDIUM,"You have ₹2,157.43 in unused benefits. Check your available card benefits and use them when applicable."
+375767678113375,Christopher,Patterson,116997.45,4286.36,2130.9,2155.46,1512,60.18,MEDIUM,"You have ₹2,155.46 in unused benefits. Check your available card benefits and use them when applicable."
+2286236465059468,Morgan,Murray,108026.64,3953.6,1799.27,2154.33,1513,60.16,MEDIUM,"You have ₹2,154.33 in unused benefits. Check your available card benefits and use them when applicable."
+676281772837,Alicia,Bishop,114334.38,4300.3099999999995,2150.0,2150.31,1524,60.1,MEDIUM,"You have ₹2,150.31 in unused benefits. Check your available card benefits and use them when applicable."
+4769426683924058915,Andrea,Cruz,126366.77,4225.68,2082.09,2143.59,2027,60.01,MEDIUM,"You have ₹2,143.59 in unused benefits. Check your available card benefits and use them when applicable."
+2383461948823908,Patrick,Vaughan,122678.24,4106.18,1964.33,2141.85,2037,59.99,MEDIUM,"You have ₹2,141.85 in unused benefits. Check your available card benefits and use them when applicable."
+6011860238257910,Lisa,Mendez,130640.59,4282.26,2140.54,2141.72,2087,59.98,MEDIUM,"You have ₹2,141.72 in unused benefits. Check your available card benefits and use them when applicable."
+3560725013359375,Brooke,Smith,128767.34,4175.85,2035.98,2139.87,2049,59.96,MEDIUM,"You have ₹2,139.87 in unused benefits. Check your available card benefits and use them when applicable."
+6597888193422452,Bill,Lane,134637.93,4464.8,2325.23,2139.57,2064,59.95,MEDIUM,"You have ₹2,139.57 in unused benefits. Check your available card benefits and use them when applicable."
+3518669219150142,Dorothy,Thomas,130379.62,4049.57,1914.85,2134.72,2525,59.89,MEDIUM,"You have ₹2,134.72 in unused benefits. Check your available card benefits and use them when applicable."
+4265776278887457,Christine,Best,132522.65,4393.56,2260.92,2132.64,2032,59.86,MEDIUM,"You have ₹2,132.64 in unused benefits. Check your available card benefits and use them when applicable."
+30343344410970,Jacob,Dawson,107119.88,4137.17,2005.71,2131.46,1523,59.84,MEDIUM,"You have ₹2,131.46 in unused benefits. Check your available card benefits and use them when applicable."
+4384910379661778,Michelle,Russell,115461.3,4318.24,2191.0,2127.2400000000002,1523,59.78,MEDIUM,"You have ₹2,127.24 in unused benefits. Check your available card benefits and use them when applicable."
+5456776410929288,Taylor,Khan,126031.57,4334.2,2208.97,2125.23,2037,59.75,MEDIUM,"You have ₹2,125.23 in unused benefits. Check your available card benefits and use them when applicable."
+4736845434667908128,Toni,Gomez,131795.24,4481.81,2359.15,2122.66,2035,59.72,MEDIUM,"You have ₹2,122.66 in unused benefits. Check your available card benefits and use them when applicable."
+213180742685905,Kayla,Sutton,120327.36,4251.05,2130.24,2120.81,2036,59.69,MEDIUM,"You have ₹2,120.81 in unused benefits. Check your available card benefits and use them when applicable."
+5130484058948421,Ronald,White,109295.91,4032.08,1913.78,2118.3,1026,59.66,MEDIUM,"You have ₹2,118.30 in unused benefits. Check your available card benefits and use them when applicable."
+4509142395811241,Margaret,Williams,125164.73,4188.57,2076.17,2112.4,2016,59.57,MEDIUM,"You have ₹2,112.40 in unused benefits. Check your available card benefits and use them when applicable."
+4319584480204988982,Kathleen,Nash,126792.35,4195.22,2087.34,2107.88,2032,59.51,MEDIUM,"You have ₹2,107.88 in unused benefits. Check your available card benefits and use them when applicable."
+5359543825610251,Michael,Francis,124324.86,3993.86,1888.23,2105.63,2043,59.48,MEDIUM,"You have ₹2,105.63 in unused benefits. Check your available card benefits and use them when applicable."
+3573030041201292,Joanne,Williams,127636.62,3957.52,1856.41,2101.11,2089,59.42,MEDIUM,"You have ₹2,101.11 in unused benefits. Check your available card benefits and use them when applicable."
+30175986190993,Rebecca,Butler,124566.73,4095.11,1995.53,2099.58,2059,59.39,MEDIUM,"You have ₹2,099.58 in unused benefits. Check your available card benefits and use them when applicable."
+4294930380592,Misty,Rivera,125069.65,4209.64,2110.35,2099.29,2075,59.39,MEDIUM,"You have ₹2,099.29 in unused benefits. Check your available card benefits and use them when applicable."
+675909898057,Christopher,Henry,98422.99,3784.66,1663.4,2121.26,1017,59.38,MEDIUM,"You have ₹2,121.26 in unused benefits. Check your available card benefits and use them when applicable."
+3593118134380341,Laura,Casey,123890.17,4178.94,2089.79,2089.15,2080,59.25,MEDIUM,"You have ₹2,089.15 in unused benefits. Check your available card benefits and use them when applicable."
+180018375329178,Michelle,Woods,129486.42,4389.91,2301.4,2088.51,1521,59.24,MEDIUM,"You have ₹2,088.51 in unused benefits. Check your available card benefits and use them when applicable."
+4449530933957323,Felicia,Mckee,124130.38,4094.79,2019.54,2075.25,2041,59.05,MEDIUM,"You have ₹2,075.25 in unused benefits. Check your available card benefits and use them when applicable."
+3523898249167098,Joshua,Carpenter,130675.94,4003.36,1928.53,2074.83,2056,59.05,MEDIUM,"You have ₹2,074.83 in unused benefits. Check your available card benefits and use them when applicable."
+3567879740649740,Tanya,Williams,127371.96,4392.07,2318.87,2073.2,2068,59.02,MEDIUM,"You have ₹2,073.20 in unused benefits. Check your available card benefits and use them when applicable."
+4079773899158,Eric,Preston,126847.04,4195.5,2124.53,2070.97,2038,58.99,MEDIUM,"You have ₹2,070.97 in unused benefits. Check your available card benefits and use them when applicable."
+4640395708703,Melissa,Krause,123886.06,4062.77,1993.01,2069.76,2038,58.98,MEDIUM,"You have ₹2,069.76 in unused benefits. Check your available card benefits and use them when applicable."
+6011693194885790,Victoria,Fleming,138809.79,4397.49,2331.18,2066.31,2573,58.93,MEDIUM,"You have ₹2,066.31 in unused benefits. Check your available card benefits and use them when applicable."
+2254799658404120,Barbara,Nelson,122144.42,4134.87,2071.78,2063.09,1522,58.88,MEDIUM,"You have ₹2,063.09 in unused benefits. Check your available card benefits and use them when applicable."
+38588538868506,Jacqueline,Curry,126846.89,4083.55,2025.41,2058.14,2048,58.81,MEDIUM,"You have ₹2,058.14 in unused benefits. Check your available card benefits and use them when applicable."
+377234009633447,Theresa,Blackwell,126453.25,4043.05,1988.57,2054.48,2024,58.76,MEDIUM,"You have ₹2,054.48 in unused benefits. Check your available card benefits and use them when applicable."
+36078114201167,Christopher,Horn,118791.07,4066.17,2013.64,2052.53,2015,58.74,MEDIUM,"You have ₹2,052.53 in unused benefits. Check your available card benefits and use them when applicable."
+4149635823017,Samuel,Farrell,127738.45,4115.4,2067.13,2048.27,2016,58.68,MEDIUM,"You have ₹2,048.27 in unused benefits. Check your available card benefits and use them when applicable."
+4671727014157745,Kenneth,Edwards,118007.7,4042.44,1993.63,2048.81,2046,58.68,MEDIUM,"You have ₹2,048.81 in unused benefits. Check your available card benefits and use them when applicable."
+374125201044065,Christopher,Gilbert,103435.58,3983.71,1939.89,2043.82,1534,58.61,MEDIUM,"You have ₹2,043.82 in unused benefits. Check your available card benefits and use them when applicable."
+630469040731,Meredith,Ayala,124645.52,4059.51,2016.23,2043.28,2047,58.61,MEDIUM,"You have ₹2,043.28 in unused benefits. Check your available card benefits and use them when applicable."
+38580485618059,Teresa,Clark,120744.19,4173.29,2130.4,2042.89,2066,58.6,MEDIUM,"You have ₹2,042.89 in unused benefits. Check your available card benefits and use them when applicable."
+2266735643685262,Carlos,Chung,121114.19,3835.11,1792.98,2042.1299999999999,2050,58.59,MEDIUM,"You have ₹2,042.13 in unused benefits. Check your available card benefits and use them when applicable."
+584673555952,Jessica,Jordan,125572.94,4148.92,2112.63,2036.29,2036,58.51,MEDIUM,"You have ₹2,036.29 in unused benefits. Check your available card benefits and use them when applicable."
+2248735346244816,Jacob,Weber,116082.04,3927.46,1893.06,2034.4,2035,58.48,MEDIUM,"You have ₹2,034.40 in unused benefits. Check your available card benefits and use them when applicable."
+4128730454058057622,Monique,Martin,121737.63,4003.41,1975.12,2028.29,2034,58.4,MEDIUM,"You have ₹2,028.29 in unused benefits. Check your available card benefits and use them when applicable."
+2297447006766555,Laura,Walker,124194.62,4118.76,2097.21,2021.55,2075,58.3,MEDIUM,"You have ₹2,021.55 in unused benefits. Check your available card benefits and use them when applicable."
+4797297220948468262,Erica,Briggs,124572.35,4025.4,2006.2,2019.2,2541,58.27,MEDIUM,"You have ₹2,019.20 in unused benefits. Check your available card benefits and use them when applicable."
+4220345354880,Patrick,Torres,111345.77,4246.34,2229.8,2016.54,1557,58.23,MEDIUM,"You have ₹2,016.54 in unused benefits. Check your available card benefits and use them when applicable."
+377113842678100,Billy,Gallagher,118863.79,4022.1,2008.93,2013.17,2024,58.18,MEDIUM,"You have ₹2,013.17 in unused benefits. Check your available card benefits and use them when applicable."
+502012776709,Sherry,Martinez,127686.6,4239.33,2228.71,2010.6200000000001,2001,58.15,MEDIUM,"You have ₹2,010.62 in unused benefits. Check your available card benefits and use them when applicable."
+375248307838179,Joshua,Mendoza,123872.39,4381.89,2371.71,2010.18,2053,58.14,MEDIUM,"You have ₹2,010.18 in unused benefits. Check your available card benefits and use them when applicable."
+2283743876903625,Shannon,Williams,128123.15,3981.77,1981.78,1999.99,2562,58.0,MEDIUM,"You have ₹1,999.99 in unused benefits. Check your available card benefits and use them when applicable."
+4239552724014407,Carl,Hernandez,115361.47,4061.28,2062.7599999999998,1998.52,1551,57.98,MEDIUM,"You have ₹1,998.52 in unused benefits. Check your available card benefits and use them when applicable."
+213154573301411,Christopher,Sheppard,108082.54,3988.24,1989.6,1998.64,1054,57.98,MEDIUM,"You have ₹1,998.64 in unused benefits. Check your available card benefits and use them when applicable."
+4500002361389,Joseph,Nixon,120455.39,4112.5,2114.57,1997.93,2015,57.97,MEDIUM,"You have ₹1,997.93 in unused benefits. Check your available card benefits and use them when applicable."
+573860193545,Cristian,Jones,123801.12,3968.26,1971.5,1996.76,2092,57.95,MEDIUM,"You have ₹1,996.76 in unused benefits. Check your available card benefits and use them when applicable."
+4587577161160601,Tina,Lawrence,123280.53,3884.29,1893.61,1990.68,2050,57.87,MEDIUM,"You have ₹1,990.68 in unused benefits. Check your available card benefits and use them when applicable."
+3506040590383211,Michael,Orozco,103339.96,3859.67,1875.78,1983.89,1019,57.77,MEDIUM,"You have ₹1,983.89 in unused benefits. Check your available card benefits and use them when applicable."
+676173792455,Brittany,Cox,107049.69,4004.16,2021.25,1982.91,1538,57.76,MEDIUM,"You have ₹1,982.91 in unused benefits. Check your available card benefits and use them when applicable."
+501802953619,Robert,Flores,105725.56,3672.2,1689.89,1982.31,1559,57.75,MEDIUM,"You have ₹1,982.31 in unused benefits. Check your available card benefits and use them when applicable."
+30501624614310,Amanda,Smith,123209.1,3905.29,1924.2,1981.09,2058,57.74,MEDIUM,"You have ₹1,981.09 in unused benefits. Check your available card benefits and use them when applicable."
+4393520897625,Charles,Rodriguez,103573.23,3890.87,1911.16,1979.71,1036,57.72,MEDIUM,"You have ₹1,979.71 in unused benefits. Check your available card benefits and use them when applicable."
+3576021480694169,Dawn,Gray,127102.97,3944.61,1965.13,1979.48,2527,57.71,MEDIUM,"You have ₹1,979.48 in unused benefits. Check your available card benefits and use them when applicable."
+345389171551808,Justin,Fowler,117004.11,3863.42,1884.33,1979.09,2087,57.71,MEDIUM,"You have ₹1,979.09 in unused benefits. Check your available card benefits and use them when applicable."
+3513618443244549,Amber,Perez,116015.27,3914.05,1939.31,1974.74,2018,57.65,MEDIUM,"You have ₹1,974.74 in unused benefits. Check your available card benefits and use them when applicable."
+4642894980163,Eddie,Mendez,120462.62,3843.04,1874.92,1968.12,2021,57.55,MEDIUM,"You have ₹1,968.12 in unused benefits. Check your available card benefits and use them when applicable."
+4060579726528237,Steven,Sanders,106249.57,3913.27,1945.89,1967.38,1543,57.54,MEDIUM,"You have ₹1,967.38 in unused benefits. Check your available card benefits and use them when applicable."
+3598304579370089,Vincent,Flowers,122670.89,3951.84,1988.46,1963.38,2039,57.49,MEDIUM,"You have ₹1,963.38 in unused benefits. Check your available card benefits and use them when applicable."
+2291163933867244,Jeff,Elliott,109741.88,3791.58,1829.94,1961.64,1561,57.46,MEDIUM,"You have ₹1,961.64 in unused benefits. Check your available card benefits and use them when applicable."
+3501509250702469,Frank,Anderson,117991.67,3937.65,1976.32,1961.33,2063,57.46,MEDIUM,"You have ₹1,961.33 in unused benefits. Check your available card benefits and use them when applicable."
+3566875419572867,Adam,Mcdonald,106948.32,3952.91,1991.6,1961.31,1022,57.46,MEDIUM,"You have ₹1,961.31 in unused benefits. Check your available card benefits and use them when applicable."
+4247921790666,Judith,Moss,110189.95,3937.98,1977.44,1960.54,1549,57.45,MEDIUM,"You have ₹1,960.54 in unused benefits. Check your available card benefits and use them when applicable."
+3564839259330465,Robert,Ashley,119780.02,3861.14,1902.67,1958.47,2013,57.42,MEDIUM,"You have ₹1,958.47 in unused benefits. Check your available card benefits and use them when applicable."
+3568255211412877,Timothy,Gomez,115840.27,3702.41,1746.93,1955.48,2034,57.38,MEDIUM,"You have ₹1,955.48 in unused benefits. Check your available card benefits and use them when applicable."
+4488258847705225890,Jessica,Shaw,110211.85,4007.15,2053.77,1953.38,1557,57.35,MEDIUM,"You have ₹1,953.38 in unused benefits. Check your available card benefits and use them when applicable."
+3586955669388457,Benjamin,Rogers,101158.51,3847.5,1899.2,1948.3,1023,57.28,MEDIUM,"You have ₹1,948.30 in unused benefits. Check your available card benefits and use them when applicable."
+4365382885912355,Robert,Goodman,105568.67,3778.23,1831.12,1947.11,1040,57.26,MEDIUM,"You have ₹1,947.11 in unused benefits. Check your available card benefits and use them when applicable."
+6554245334757802,Monique,Robinson,121787.87,4110.55,2168.65,1941.9,1543,57.19,MEDIUM,"You have ₹1,941.90 in unused benefits. Check your available card benefits and use them when applicable."
+2233882705243596,Jamie,Robinson,107945.85,3867.82,1926.85,1940.97,1578,57.17,MEDIUM,"You have ₹1,940.97 in unused benefits. Check your available card benefits and use them when applicable."
+3567697931646329,John,Stevens,125374.08,3815.68,1876.75,1938.93,2521,57.15,MEDIUM,"You have ₹1,938.93 in unused benefits. Check your available card benefits and use them when applicable."
+4550599031376731,Angela,West,109289.95,3781.53,1848.63,1932.9,1540,57.06,MEDIUM,"You have ₹1,932.90 in unused benefits. Check your available card benefits and use them when applicable."
+345832460465610,Jason,Mcmahon,105795.17,3764.33,1832.59,1931.74,1535,57.04,MEDIUM,"You have ₹1,931.74 in unused benefits. Check your available card benefits and use them when applicable."
+347073228412010,Ryan,Johnson,98893.77,3626.64,1680.37,1946.27,1052,57.03,MEDIUM,"You have ₹1,946.27 in unused benefits. Check your available card benefits and use them when applicable."
+2235613922823698,Melissa,Mcclure,119840.66,3744.27,1815.81,1928.46,2003,57.0,MEDIUM,"You have ₹1,928.46 in unused benefits. Check your available card benefits and use them when applicable."
+6011999606625827,Ronald,Carson,104803.97,3744.1,1818.72,1925.38,1517,56.96,MEDIUM,"You have ₹1,925.38 in unused benefits. Check your available card benefits and use them when applicable."
+36485887555770,Michael,Gross,143028.29,3737.45,1823.5,1913.95,1959,56.8,MEDIUM,"You have ₹1,913.95 in unused benefits. Check your available card benefits and use them when applicable."
+4951647200979051,Kimberly,Miller,122017.83,3799.72,1886.3799999999999,1913.34,2043,56.79,MEDIUM,"You have ₹1,913.34 in unused benefits. Check your available card benefits and use them when applicable."
+6011552879910390,Robert,Long,107054.96,3882.52,1970.87,1911.65,1054,56.76,MEDIUM,"You have ₹1,911.65 in unused benefits. Check your available card benefits and use them when applicable."
+30118423745458,Jared,Velazquez,123996.64,3886.71,1977.82,1908.89,2054,56.72,MEDIUM,"You have ₹1,908.89 in unused benefits. Check your available card benefits and use them when applicable."
+3596357274378601,David,Everett,115412.23,3667.69,1761.14,1906.55,2070,56.69,MEDIUM,"You have ₹1,906.55 in unused benefits. Check your available card benefits and use them when applicable."
+4302475216404898,Daniel,Cain,105606.76,3891.38,1985.76,1905.62,1541,56.68,MEDIUM,"You have ₹1,905.62 in unused benefits. Check your available card benefits and use them when applicable."
+213155997615567,James,Yoder,104248.19,3768.35,1862.69,1905.66,1023,56.68,MEDIUM,"You have ₹1,905.66 in unused benefits. Check your available card benefits and use them when applicable."
+4708992452821239,Jared,Walters,113633.02,3768.8,1865.95,1902.85,2014,56.64,MEDIUM,"You have ₹1,902.85 in unused benefits. Check your available card benefits and use them when applicable."
+60422928733,Jeffrey,Powers,105640.2,3711.11,1809.44,1901.67,1531,56.62,MEDIUM,"You have ₹1,901.67 in unused benefits. Check your available card benefits and use them when applicable."
+3549202406645667,Larry,Williams,105524.95,3785.1,1884.35,1900.75,1527,56.61,MEDIUM,"You have ₹1,900.75 in unused benefits. Check your available card benefits and use them when applicable."
+213178765398315,Alan,Colon,119177.55,3903.94,2003.42,1900.52,2002,56.61,MEDIUM,"You have ₹1,900.52 in unused benefits. Check your available card benefits and use them when applicable."
+30029052116970,Curtis,Young,118440.17,3787.69,1887.38,1900.31,2080,56.6,MEDIUM,"You have ₹1,900.31 in unused benefits. Check your available card benefits and use them when applicable."
+38052002992326,Anna,Logan,124081.92,3826.5,1928.67,1897.83,2588,56.57,MEDIUM,"You have ₹1,897.83 in unused benefits. Check your available card benefits and use them when applicable."
+4653879239169997,Monica,Tucker,120945.28,3994.14,2099.35,1894.79,2564,56.53,MEDIUM,"You have ₹1,894.79 in unused benefits. Check your available card benefits and use them when applicable."
+5559857416065248,Jack,Hill,115147.81,3971.66,2081.45,1890.21,1564,56.46,MEDIUM,"You have ₹1,890.21 in unused benefits. Check your available card benefits and use them when applicable."
+3502377050801561,Kathleen,Martin,104238.63,3761.99,1874.07,1887.92,1543,56.43,MEDIUM,"You have ₹1,887.92 in unused benefits. Check your available card benefits and use them when applicable."
+676195318214,Brandy,Quinn,121176.89,3666.99,1781.14,1885.85,2051,56.4,MEDIUM,"You have ₹1,885.85 in unused benefits. Check your available card benefits and use them when applicable."
+4169759661243568,Jamie,Carr,119384.81,3744.8,1869.54,1875.26,2069,56.25,MEDIUM,"You have ₹1,875.26 in unused benefits. Check your available card benefits and use them when applicable."
+6011679934075347,Jennifer,Gonzalez,99945.62,3306.28,1430.91,1875.3700000000001,1527,56.24,MEDIUM,"You have ₹1,875.37 in unused benefits. Check your available card benefits and use them when applicable."
+375974680629816,Roberta,Mccarthy,118120.78,3710.16,1837.66,1872.5,2025,56.22,MEDIUM,"You have ₹1,872.50 in unused benefits. Check your available card benefits and use them when applicable."
+3525668150756629,Christopher,Choi,105047.05,3801.71,1936.94,1864.77,1033,56.11,MEDIUM,"You have ₹1,864.77 in unused benefits. Check your available card benefits and use them when applicable."
+372382441451095,Brent,Terrell,100683.42,3462.9900000000002,1600.84,1862.15,1527,56.07,MEDIUM,"You have ₹1,862.15 in unused benefits. Check your available card benefits and use them when applicable."
+3559723917628303,Matthew,Huerta,100714.34,3650.59,1789.14,1861.45,1020,56.06,MEDIUM,"You have ₹1,861.45 in unused benefits. Check your available card benefits and use them when applicable."
+675990301623,Amanda,Spencer,112762.0,3788.7,1928.29,1860.41,2042,56.05,MEDIUM,"You have ₹1,860.41 in unused benefits. Check your available card benefits and use them when applicable."
+3587960728692500,Kathy,Hughes,143866.0,3780.87,1920.07,1860.8,1979,56.05,MEDIUM,"You have ₹1,860.80 in unused benefits. Check your available card benefits and use them when applicable."
+3533012926413100,Megan,Bernard,123069.42,3990.26,2131.14,1859.1200000000001,2101,56.03,MEDIUM,"You have ₹1,859.12 in unused benefits. Check your available card benefits and use them when applicable."
+571844099986,Susan,Mills,99329.33,3531.23,1665.68,1865.55,1542,55.98,MEDIUM,"You have ₹1,865.55 in unused benefits. Check your available card benefits and use them when applicable."
+4158945090781624,Justin,Bell,114164.82,3695.22,1839.3700000000001,1855.85,2058,55.98,MEDIUM,"You have ₹1,855.85 in unused benefits. Check your available card benefits and use them when applicable."
+4400011257587661852,Marissa,Powell,123540.59,3733.69,1881.55,1852.14,2030,55.93,MEDIUM,"You have ₹1,852.14 in unused benefits. Check your available card benefits and use them when applicable."
+4198470814557,Christie,Williamson,117961.01,3770.6,1918.81,1851.79,2028,55.93,MEDIUM,"You have ₹1,851.79 in unused benefits. Check your available card benefits and use them when applicable."
+4689147265057948423,Steven,Brooks,101105.95,3554.92,1709.3799999999999,1845.54,1535,55.84,MEDIUM,"You have ₹1,845.54 in unused benefits. Check your available card benefits and use them when applicable."
+30033162392091,Kevin,Summers,104274.43,3794.06,1953.5,1840.56,1043,55.77,MEDIUM,"You have ₹1,840.56 in unused benefits. Check your available card benefits and use them when applicable."
+38530489946071,Laura,Johns,127139.52,3788.04,1948.04,1840.0,2044,55.76,MEDIUM,"You have ₹1,840.00 in unused benefits. Check your available card benefits and use them when applicable."
+30235268718158,Kenneth,Doyle,108938.77,3680.69,1842.06,1838.63,1524,55.74,MEDIUM,"You have ₹1,838.63 in unused benefits. Check your available card benefits and use them when applicable."
+3560697798177746,Matthew,Young,101709.45,3673.84,1836.18,1837.66,1555,55.73,MEDIUM,"You have ₹1,837.66 in unused benefits. Check your available card benefits and use them when applicable."
+4469777115158234880,Gregory,Graham,110269.24,3582.05,1746.11,1835.94,2058,55.7,MEDIUM,"You have ₹1,835.94 in unused benefits. Check your available card benefits and use them when applicable."
+4538566639857,Jerry,Kelly,108255.85,3716.71,1881.54,1835.17,1569,55.69,MEDIUM,"You have ₹1,835.17 in unused benefits. Check your available card benefits and use them when applicable."
+3533742182628021,Robert,Haynes,121544.14,3707.0,1873.2,1833.8,2587,55.67,MEDIUM,"You have ₹1,833.80 in unused benefits. Check your available card benefits and use them when applicable."
+180042946491150,Charles,Robles,118935.62,3790.42,1963.32,1827.1,2029,55.58,MEDIUM,"You have ₹1,827.10 in unused benefits. Check your available card benefits and use them when applicable."
+4377338765909719,Nicholas,Mcmahon,121059.43,3885.69,2062.55,1823.14,2073,55.52,MEDIUM,"You have ₹1,823.14 in unused benefits. Check your available card benefits and use them when applicable."
+3558652751678952,Teresa,Blankenship,105603.11,3676.87,1854.9,1821.97,1525,55.51,MEDIUM,"You have ₹1,821.97 in unused benefits. Check your available card benefits and use them when applicable."
+4208110975550360171,David,Bonilla,103070.55,3675.97,1853.93,1822.04,1039,55.51,MEDIUM,"You have ₹1,822.04 in unused benefits. Check your available card benefits and use them when applicable."
+5596347693144598,Joseph,Moody,107024.75,3883.4900000000002,2065.19,1818.3,1518,55.46,MEDIUM,"You have ₹1,818.30 in unused benefits. Check your available card benefits and use them when applicable."
+2348245054386329,Justin,Gay,109473.41,3737.76,1919.73,1818.03,1563,55.45,MEDIUM,"You have ₹1,818.03 in unused benefits. Check your available card benefits and use them when applicable."
+2713913904780408,Jacqueline,Howard,101588.79,3662.28,1847.37,1814.91,1597,55.41,MEDIUM,"You have ₹1,814.91 in unused benefits. Check your available card benefits and use them when applicable."
+2576709887791552,Joseph,Morgan,112274.65,4084.98,2270.39,1814.59,1538,55.4,MEDIUM,"You have ₹1,814.59 in unused benefits. Check your available card benefits and use them when applicable."
+568279015842,Micheal,Hernandez,97101.83,3655.11,1802.61,1852.5,1070,55.36,MEDIUM,"You have ₹1,852.50 in unused benefits. Check your available card benefits and use them when applicable."
+38295635583927,Candice,Brown,113131.52,3628.05,1817.29,1810.76,2052,55.35,MEDIUM,"You have ₹1,810.76 in unused benefits. Check your available card benefits and use them when applicable."
+213161231269724,Alyssa,Morgan,100244.36,3564.66,1756.47,1808.19,1540,55.31,MEDIUM,"You have ₹1,808.19 in unused benefits. Check your available card benefits and use them when applicable."
+343668971234893,Sally,Moore,103382.59,3777.12,1969.43,1807.69,1529,55.31,MEDIUM,"You have ₹1,807.69 in unused benefits. Check your available card benefits and use them when applicable."
+4476840372112,Steven,Walters,111276.82,3630.91,1824.81,1806.1,2109,55.29,MEDIUM,"You have ₹1,806.10 in unused benefits. Check your available card benefits and use them when applicable."
+30082025922891,Kathleen,Thompson,107295.59,3628.37,1824.57,1803.8,1550,55.25,MEDIUM,"You have ₹1,803.80 in unused benefits. Check your available card benefits and use them when applicable."
+6547670341037171,Bryce,Joseph,103350.44,3624.36,1825.07,1799.29,1531,55.19,MEDIUM,"You have ₹1,799.29 in unused benefits. Check your available card benefits and use them when applicable."
+6011934240159560,Joshua,Cohen,101443.56999999999,3709.68,1911.8799999999999,1797.8,1014,55.17,MEDIUM,"You have ₹1,797.80 in unused benefits. Check your available card benefits and use them when applicable."
+343464013864032,Jodi,Foster,101850.14,3625.07,1829.33,1795.74,1511,55.14,MEDIUM,"You have ₹1,795.74 in unused benefits. Check your available card benefits and use them when applicable."
+5501083170975659,Wayne,Payne,100466.21,3724.45,1935.41,1789.04,1549,55.05,MEDIUM,"You have ₹1,789.04 in unused benefits. Check your available card benefits and use them when applicable."
+6573561108825071,Kristina,Lewis,100510.8,3631.36,1843.4,1787.96,1527,55.03,MEDIUM,"You have ₹1,787.96 in unused benefits. Check your available card benefits and use them when applicable."
+6011399591920186,Maria,Roy,106041.46,3461.75,1678.45,1783.3,2023,54.97,MEDIUM,"You have ₹1,783.30 in unused benefits. Check your available card benefits and use them when applicable."
+3514897282719543,Steven,Faulkner,104524.46,3693.04,1909.15,1783.89,1496,54.97,MEDIUM,"You have ₹1,783.89 in unused benefits. Check your available card benefits and use them when applicable."
+5580563567307107,Stanley,Dickson,99940.77,3672.46,1888.64,1783.82,1050,54.96,MEDIUM,"You have ₹1,783.82 in unused benefits. Check your available card benefits and use them when applicable."
+3512365128314616,Francisco,Kemp,110573.07,3695.87,1915.26,1780.61,2013,54.93,MEDIUM,"You have ₹1,780.61 in unused benefits. Check your available card benefits and use them when applicable."
+30153452207526,Robin,Smith,101960.86,3638.85,1858.68,1780.17,1560,54.92,MEDIUM,"You have ₹1,780.17 in unused benefits. Check your available card benefits and use them when applicable."
+373043435942726,Vincent,Richards,98183.65,3543.66,1741.3700000000001,1802.29,1049,54.87,MEDIUM,"You have ₹1,802.29 in unused benefits. Check your available card benefits and use them when applicable."
+3583793405872580,Beth,Lambert,112757.89,3544.84,1769.13,1775.71,2026,54.86,MEDIUM,"You have ₹1,775.71 in unused benefits. Check your available card benefits and use them when applicable."
+4727244663135968,Mary,Lewis,105218.38,3768.54,1994.06,1774.48,1560,54.84,MEDIUM,"You have ₹1,774.48 in unused benefits. Check your available card benefits and use them when applicable."
+3552581383553463,Jonathan,Castro,105418.35,3555.22,1790.47,1764.75,1553,54.71,MEDIUM,"You have ₹1,764.75 in unused benefits. Check your available card benefits and use them when applicable."
+180065479077096,Krystal,Gamble,105370.03,3595.37,1834.27,1761.1,1544,54.66,MEDIUM,"You have ₹1,761.10 in unused benefits. Check your available card benefits and use them when applicable."
+2269768987945882,Shannon,Patterson,107954.02,3624.54,1863.65,1760.89,1577,54.65,MEDIUM,"You have ₹1,760.89 in unused benefits. Check your available card benefits and use them when applicable."
+4186530744674,Casey,Howell,106809.54,3567.45,1819.9,1747.55,1581,54.47,MEDIUM,"You have ₹1,747.55 in unused benefits. Check your available card benefits and use them when applicable."
+4155021259183870,Renee,Parrish,109728.53,3485.88,1737.92,1747.96,2030,54.47,MEDIUM,"You have ₹1,747.96 in unused benefits. Check your available card benefits and use them when applicable."
+376656886990758,Richard,Vance,107956.91,3397.17,1655.97,1741.2,1537,54.38,MEDIUM,"You have ₹1,741.20 in unused benefits. Check your available card benefits and use them when applicable."
+3523843138706408,Grace,Williams,109341.19,3639.16,1899.8,1739.36,2056,54.35,MEDIUM,"You have ₹1,739.36 in unused benefits. Check your available card benefits and use them when applicable."
+583699482621,Jennifer,Jones,100972.57,3786.16,2047.11,1739.05,1505,54.35,MEDIUM,"You have ₹1,739.05 in unused benefits. Check your available card benefits and use them when applicable."
+378278619832195,Mary,Mcintyre,106027.95,3723.48,1987.09,1736.39,1558,54.31,MEDIUM,"You have ₹1,736.39 in unused benefits. Check your available card benefits and use them when applicable."
+6011542681743618,Emily,Hall,113476.27,3572.46,1836.69,1735.77,2090,54.3,MEDIUM,"You have ₹1,735.77 in unused benefits. Check your available card benefits and use them when applicable."
+213102873001603,Joanne,Padilla,100709.91,3314.39,1583.41,1730.98,1526,54.23,MEDIUM,"You have ₹1,730.98 in unused benefits. Check your available card benefits and use them when applicable."
+676369110710,David,Wolfe,113588.93,3595.45,1868.55,1726.9,2049,54.18,MEDIUM,"You have ₹1,726.90 in unused benefits. Check your available card benefits and use them when applicable."
+4958589671582726883,Aaron,Pena,97973.69,3553.96,1804.03,1749.93,1476,54.09,MEDIUM,"You have ₹1,749.93 in unused benefits. Check your available card benefits and use them when applicable."
+4981132848794,Joseph,Spencer,95104.77,3293.09,1511.02,1782.07,1525,53.97,MEDIUM,"You have ₹1,782.07 in unused benefits. Check your available card benefits and use them when applicable."
+3533800906065217,Amber,Thornton,101834.08,3194.29,1482.12,1712.17,1512,53.97,MEDIUM,"You have ₹1,712.17 in unused benefits. Check your available card benefits and use them when applicable."
+4800395067176717,Daniel,Owens,98531.7,3427.13,1695.8600000000001,1731.27,1543,53.94,MEDIUM,"You have ₹1,731.27 in unused benefits. Check your available card benefits and use them when applicable."
+30290551782700,John,Clarke,100073.92,3489.38,1782.89,1706.49,1522,53.89,MEDIUM,"You have ₹1,706.49 in unused benefits. Check your available card benefits and use them when applicable."
+213173753804333,Joseph,Wagner,103644.68,3469.78,1763.91,1705.8700000000001,1554,53.88,MEDIUM,"You have ₹1,705.87 in unused benefits. Check your available card benefits and use them when applicable."
+4474324669797121,Matthew,Russell,98406.27,3365.63,1638.59,1727.04,1527,53.86,MEDIUM,"You have ₹1,727.04 in unused benefits. Check your available card benefits and use them when applicable."
+213163860545705,Mark,Tyler,97906.83,3578.36,1846.21,1732.15,1026,53.83,MEDIUM,"You have ₹1,732.15 in unused benefits. Check your available card benefits and use them when applicable."
+3540075240003197,Christian,Johns,104208.09,3454.12,1753.34,1700.78,2028,53.81,MEDIUM,"You have ₹1,700.78 in unused benefits. Check your available card benefits and use them when applicable."
+30328384440870,Helen,Campbell,100931.97,3473.35,1774.19,1699.16,1543,53.79,MEDIUM,"You have ₹1,699.16 in unused benefits. Check your available card benefits and use them when applicable."
+4783226709001,Jessica,Garcia,96649.63,3295.94,1550.14,1745.8,1560,53.77,MEDIUM,"You have ₹1,745.80 in unused benefits. Check your available card benefits and use them when applicable."
+36721445180895,Cesar,Smith,100502.7,3457.24,1759.23,1698.01,1535,53.77,MEDIUM,"You have ₹1,698.01 in unused benefits. Check your available card benefits and use them when applicable."
+213174467670432,James,Bishop,97748.5,3304.86,1575.92,1728.94,1528,53.75,MEDIUM,"You have ₹1,728.94 in unused benefits. Check your available card benefits and use them when applicable."
+5388659976630693,Charles,Preston,100979.25,3339.35,1643.6,1695.75,1558,53.74,MEDIUM,"You have ₹1,695.75 in unused benefits. Check your available card benefits and use them when applicable."
+501899453424,Jessica,Dominguez,99202.86,3632.8,1925.48,1707.32,1520,53.74,MEDIUM,"You have ₹1,707.32 in unused benefits. Check your available card benefits and use them when applicable."
+4683520018489354,Charles,Carrillo,110189.51,3451.7,1765.46,1686.24,1538,53.61,MEDIUM,"You have ₹1,686.24 in unused benefits. Check your available card benefits and use them when applicable."
+30404291151692,Savannah,Lewis,99938.43,3320.43,1638.6,1681.83,1058,53.53,MEDIUM,"You have ₹1,681.83 in unused benefits. Check your available card benefits and use them when applicable."
+639030014711,Stephen,Lopez,94721.85,3428.31,1674.39,1753.92,1033,53.5,MEDIUM,"You have ₹1,753.92 in unused benefits. Check your available card benefits and use them when applicable."
+3519607465576254,Audrey,Gonzalez,101271.79,3470.5099999999998,1792.43,1678.08,1547,53.49,MEDIUM,"You have ₹1,678.08 in unused benefits. Check your available card benefits and use them when applicable."
+180072527505094,Cody,Miller,98652.62,3539.73,1851.22,1688.51,1517,53.37,MEDIUM,"You have ₹1,688.51 in unused benefits. Check your available card benefits and use them when applicable."
+375082648741747,Shannon,Bell,107501.79,3340.83,1673.32,1667.51,2048,53.35,MEDIUM,"You have ₹1,667.51 in unused benefits. Check your available card benefits and use them when applicable."
+4488941175228467,Jacqueline,Washington,98023.1,3323.73,1629.35,1694.38,1045,53.33,MEDIUM,"You have ₹1,694.38 in unused benefits. Check your available card benefits and use them when applicable."
+36153880429415,Erik,Stevens,91816.09,3433.73,1653.3899999999999,1780.34,1060,53.29,MEDIUM,"You have ₹1,780.34 in unused benefits. Check your available card benefits and use them when applicable."
+4210078554961359092,Valerie,Clark,99718.87,3349.12,1694.24,1654.88,1556,53.11,MEDIUM,"You have ₹1,654.88 in unused benefits. Check your available card benefits and use them when applicable."
+2720830304681674,Melissa,Aguilar,98095.73,3342.53,1665.73,1676.8,1042,53.09,MEDIUM,"You have ₹1,676.80 in unused benefits. Check your available card benefits and use them when applicable."
+2296006538441789,Judy,Hogan,101672.31,3168.29,1522.01,1646.28,2033,53.05,MEDIUM,"You have ₹1,646.28 in unused benefits. Check your available card benefits and use them when applicable."
+30561214688470,Gina,Morrison,102164.67,3319.27,1678.26,1641.01,2107,52.97,MEDIUM,"You have ₹1,641.01 in unused benefits. Check your available card benefits and use them when applicable."
+4128027264554082,Kyle,Park,97951.02,3231.33,1564.68,1666.65,1534,52.92,MEDIUM,"You have ₹1,666.65 in unused benefits. Check your available card benefits and use them when applicable."
+4715741951931168360,Robert,Drake,102541.1,3399.97,1763.95,1636.02,1587,52.9,MEDIUM,"You have ₹1,636.02 in unused benefits. Check your available card benefits and use them when applicable."
+6011366578560244,Adam,Stark,110733.85,3406.34,1770.69,1635.65,2060,52.9,MEDIUM,"You have ₹1,635.65 in unused benefits. Check your available card benefits and use them when applicable."
+3598014571045296,Lisa,Clark,104608.91,3351.56,1719.44,1632.12,1001,52.85,MEDIUM,"You have ₹1,632.12 in unused benefits. Check your available card benefits and use them when applicable."
+3506042666828517,Christine,Burns,100024.71,3285.03,1657.58,1627.45,1539,52.78,MEDIUM,"You have ₹1,627.45 in unused benefits. Check your available card benefits and use them when applicable."
+630425673344,Bryan,Miller,111329.77,4036.6,2415.94,1620.66,1562,52.69,MEDIUM,"You have ₹1,620.66 in unused benefits. Check your available card benefits and use them when applicable."
+4355790796238264643,Tanner,Davis,103198.39,3306.44,1692.99,1613.45,1506,52.59,MEDIUM,"You have ₹1,613.45 in unused benefits. Check your available card benefits and use them when applicable."
+213161293389774,Catherine,Weber,96060.64,3656.42,1987.48,1668.94,1471,52.58,MEDIUM,"You have ₹1,668.94 in unused benefits. Check your available card benefits and use them when applicable."
+4482427013979020,Leslie,Ford,94533.46,3236.22,1548.93,1687.29,1537,52.53,MEDIUM,"You have ₹1,687.29 in unused benefits. Check your available card benefits and use them when applicable."
+2305336922781618,Jeffrey,Rice,102336.76,3502.24,1895.53,1606.71,1563,52.49,MEDIUM,"You have ₹1,606.71 in unused benefits. Check your available card benefits and use them when applicable."
+213126662687660,Christopher,Luna,98078.93,3141.11,1514.31,1626.8,1530,52.39,MEDIUM,"You have ₹1,626.80 in unused benefits. Check your available card benefits and use them when applicable."
+3547560454237873,Jerry,Robinson,98145.21,3231.89,1611.48,1620.41,1546,52.31,MEDIUM,"You have ₹1,620.41 in unused benefits. Check your available card benefits and use them when applicable."
+213195754007681,Zachary,Allen,95744.47,3195.04,1541.21,1653.83,1523,52.3,MEDIUM,"You have ₹1,653.83 in unused benefits. Check your available card benefits and use them when applicable."
+3501942333500073,Lori,Bishop,101959.27,3131.69,1540.9,1590.79,2052,52.27,MEDIUM,"You have ₹1,590.79 in unused benefits. Check your available card benefits and use them when applicable."
+503848303379,Gregory,Wallace,99595.92,3222.73,1630.22,1592.51,1549,52.21,MEDIUM,"You have ₹1,592.51 in unused benefits. Check your available card benefits and use them when applicable."
+3547574373318979,Jacob,Patel,98738.37,3315.28,1722.96,1592.32,1559,52.04,MEDIUM,"You have ₹1,592.32 in unused benefits. Check your available card benefits and use them when applicable."
+213175487106448,Diane,Jackson,96359.17,3253.2,1628.35,1624.85,1548,52.02,MEDIUM,"You have ₹1,624.85 in unused benefits. Check your available card benefits and use them when applicable."
+4169388510116,Marcia,Molina,97643.75,3480.68,1878.32,1602.36,1535,51.96,MEDIUM,"You have ₹1,602.36 in unused benefits. Check your available card benefits and use them when applicable."
+341546199006537,Mark,Brown,100373.9,3350.59,1781.92,1568.67,1568,51.96,MEDIUM,"You have ₹1,568.67 in unused benefits. Check your available card benefits and use them when applicable."
+180064817343047,Patricia,Gonzalez,94584.21,3272.25,1633.1,1639.15,1538,51.86,MEDIUM,"You have ₹1,639.15 in unused benefits. Check your available card benefits and use them when applicable."
+180084576295055,David,Kirby,95228.85,3102.59,1480.49,1622.1,1512,51.76,MEDIUM,"You have ₹1,622.10 in unused benefits. Check your available card benefits and use them when applicable."
+6595970453799027,Gina,Gomez,95004.54,3289.4,1666.12,1623.28,1548,51.73,MEDIUM,"You have ₹1,623.28 in unused benefits. Check your available card benefits and use them when applicable."
+344342339068828,Ruth,Fuller,97053.98,3471.48,1877.22,1594.26,1532,51.73,MEDIUM,"You have ₹1,594.26 in unused benefits. Check your available card benefits and use them when applicable."
+4342532437704183,Kevin,Elliott,96364.3,3014.31,1410.86,1603.45,1539,51.72,MEDIUM,"You have ₹1,603.45 in unused benefits. Check your available card benefits and use them when applicable."
+377654590313960,Lawrence,Davis,92886.14,3280.34,1629.78,1650.56,1514,51.69,MEDIUM,"You have ₹1,650.56 in unused benefits. Check your available card benefits and use them when applicable."
+4102003771126577611,William,Fitzgerald,98852.12,3308.29,1743.82,1564.47,1523,51.67,MEDIUM,"You have ₹1,564.47 in unused benefits. Check your available card benefits and use them when applicable."
+3585052663373890,Jeffery,Brown,82117.88,3123.9,1338.07,1785.83,1021,51.43,MEDIUM,"You have ₹1,785.83 in unused benefits. Check your available card benefits and use them when applicable."
+6511349151405438,Robert,Nguyen,94724.45,3201.52,1604.34,1597.18,1545,51.31,MEDIUM,"You have ₹1,597.18 in unused benefits. Check your available card benefits and use them when applicable."
+213125815021702,Adam,Kirk,94313.47,3168.98,1579.21,1589.77,1556,51.12,MEDIUM,"You have ₹1,589.77 in unused benefits. Check your available card benefits and use them when applicable."
+4710826438164847414,Juan,Henry,92519.62,3143.09,1541.5,1601.59,1533,50.93,MEDIUM,"You have ₹1,601.59 in unused benefits. Check your available card benefits and use them when applicable."
+4119762878330989,Melinda,Gutierrez,90077.56999999999,3198.27,1561.47,1636.8,1519,50.93,MEDIUM,"You have ₹1,636.80 in unused benefits. Check your available card benefits and use them when applicable."
+375848982312810,Dale,Smith,96650.7,3169.02,1626.12,1542.9,1525,50.93,MEDIUM,"You have ₹1,542.90 in unused benefits. Check your available card benefits and use them when applicable."
+4379260813815979609,Thomas,Jenkins,94982.03,3012.11,1451.38,1560.73,1566,50.85,MEDIUM,"You have ₹1,560.73 in unused benefits. Check your available card benefits and use them when applicable."
+30263540414123,Erik,Patterson,95594.78,3083.53,1532.09,1551.44,1513,50.84,MEDIUM,"You have ₹1,551.44 in unused benefits. Check your available card benefits and use them when applicable."
+4277232699798846,Jennifer,Vance,89697.62,3016.51,1391.09,1625.42,1491,50.7,MEDIUM,"You have ₹1,625.42 in unused benefits. Check your available card benefits and use them when applicable."
+30560609640617,Michael,Olson,91263.85,3239.14,1640.19,1598.95,1567,50.64,MEDIUM,"You have ₹1,598.95 in unused benefits. Check your available card benefits and use them when applicable."
+4066595222529,Jamie,Olson,91524.03,3108.44,1517.58,1590.86,1519,50.58,MEDIUM,"You have ₹1,590.86 in unused benefits. Check your available card benefits and use them when applicable."
+213161869125933,Monica,Lane,93147.76,3106.29,1540.46,1565.83,1558,50.55,MEDIUM,"You have ₹1,565.83 in unused benefits. Check your available card benefits and use them when applicable."
+3504178999463051,Drew,Garcia,92772.01,3049.81,1482.09,1567.72,1547,50.5,MEDIUM,"You have ₹1,567.72 in unused benefits. Check your available card benefits and use them when applicable."
+4260128500325,Whitney,Gallagher,108067.99,2938.2,1475.75,1462.45,1466,50.47,MEDIUM,"You have ₹1,462.45 in unused benefits. Check your available card benefits and use them when applicable."
+4025612008285111,Krystal,Key,91934.36,3016.46,1441.45,1575.01,1514,50.44,MEDIUM,"You have ₹1,575.01 in unused benefits. Check your available card benefits and use them when applicable."
+372246459334925,Rick,Martinez,96007.41,3083.79,1570.58,1513.21,1569,50.39,MEDIUM,"You have ₹1,513.21 in unused benefits. Check your available card benefits and use them when applicable."
+30150717898388,Raymond,Lloyd,92780.5,3123.09,1564.52,1558.57,1529,50.38,MEDIUM,"You have ₹1,558.57 in unused benefits. Check your available card benefits and use them when applicable."
+3517527805128735,Tracy,Conway,97715.64,2942.26,1455.81,1486.45,1529,50.35,MEDIUM,"You have ₹1,486.45 in unused benefits. Check your available card benefits and use them when applicable."
+639046421587,Dylan,Bonilla,91754.31,3401.69,1838.15,1563.54,1003,50.24,MEDIUM,"You have ₹1,563.54 in unused benefits. Check your available card benefits and use them when applicable."
+577588686219,James,Strickland,104313.8,2770.14,1327.06,1443.08,1494,50.2,MEDIUM,"You have ₹1,443.08 in unused benefits. Check your available card benefits and use them when applicable."
+213199865312311,Christopher,Miller,91220.28,3095.62,1534.1200000000001,1561.5,1504,50.11,MEDIUM,"You have ₹1,561.50 in unused benefits. Check your available card benefits and use them when applicable."
+30518206766474,Tamara,Martinez,95981.09,2935.83,1450.52,1485.31,1519,49.99,MEDIUM,"You have ₹1,485.31 in unused benefits. Check your available card benefits and use them when applicable."
+374656033243756,David,Lewis,93164.68,3017.83,1494.42,1523.41,1535,49.96,MEDIUM,"You have ₹1,523.41 in unused benefits. Check your available card benefits and use them when applicable."
+3543299015720986,Angela,White,93858.7,3173.33,1671.99,1501.34,1009,49.79,MEDIUM,"You have ₹1,501.34 in unused benefits. Check your available card benefits and use them when applicable."
+5152054598359927,Jim,Johnson,91041.98,2971.88,1431.83,1540.05,1522,49.77,MEDIUM,"You have ₹1,540.05 in unused benefits. Check your available card benefits and use them when applicable."
+213124978348176,Steven,Arnold,91514.55,3042.18,1510.08,1532.1,1503,49.75,MEDIUM,"You have ₹1,532.10 in unused benefits. Check your available card benefits and use them when applicable."
+6506982560413523,Alice,Kemp,90024.42,3111.84,1565.65,1546.19,1056,49.65,MEDIUM,"You have ₹1,546.19 in unused benefits. Check your available card benefits and use them when applicable."
+4477156602511939689,Angela,Ross,92577.19,3084.02,1574.4,1509.62,1045,49.65,MEDIUM,"You have ₹1,509.62 in unused benefits. Check your available card benefits and use them when applicable."
+3592931352252641,Dylan,Garcia,82578.61,3104.56,1471.95,1632.61,1007,49.37,MEDIUM,"You have ₹1,632.61 in unused benefits. Check your available card benefits and use them when applicable."
+4497451418073897078,Elizabeth,Glover,89137.3,3069.99,1532.35,1537.64,1016,49.35,MEDIUM,"You have ₹1,537.64 in unused benefits. Check your available card benefits and use them when applicable."
+4890424426862856940,Jeremy,Whitney,92979.83,3049.43,1568.65,1480.78,1496,49.33,MEDIUM,"You have ₹1,480.78 in unused benefits. Check your available card benefits and use them when applicable."
+675945690716,Ellen,Smith,95650.37,2900.44,1459.31,1441.1299999999999,1570,49.31,MEDIUM,"You have ₹1,441.13 in unused benefits. Check your available card benefits and use them when applicable."
+4378993458389626,Travis,Hayes,90395.97,2968.86,1453.68,1515.18,1525,49.29,MEDIUM,"You have ₹1,515.18 in unused benefits. Check your available card benefits and use them when applicable."
+343746486082492,Jeffrey,Munoz,94869.21,2958.18,1511.27,1446.91,1540,49.23,MEDIUM,"You have ₹1,446.91 in unused benefits. Check your available card benefits and use them when applicable."
+4707867759656333,Susan,Shah,89170.54,2966.21,1445.99,1520.22,1517,49.12,MEDIUM,"You have ₹1,520.22 in unused benefits. Check your available card benefits and use them when applicable."
+4292902571056973207,Jeffrey,Smith,104220.94,2774.89,1414.1,1360.79,1512,49.05,MEDIUM,"You have ₹1,360.79 in unused benefits. Check your available card benefits and use them when applicable."
+371009169330125,Randall,Burgess,93405.46,2741.12,1307.31,1433.81,1519,48.75,MEDIUM,"You have ₹1,433.81 in unused benefits. Check your available card benefits and use them when applicable."
+4585132874641,Karen,Gordon,92072.04,2949.85,1501.85,1448.0,1535,48.69,MEDIUM,"You have ₹1,448.00 in unused benefits. Check your available card benefits and use them when applicable."
+3591919803438423,Brian,Williams,88351.49,2969.87,1468.74,1501.13,1526,48.69,MEDIUM,"You have ₹1,501.13 in unused benefits. Check your available card benefits and use them when applicable."
+4989847570577635369,Vanessa,Anderson,88195.62,3073.99,1573.18,1500.81,1007,48.65,MEDIUM,"You have ₹1,500.81 in unused benefits. Check your available card benefits and use them when applicable."
+3538520143479972,Cassandra,Nunez,88514.24,3010.81,1518.67,1492.14,1542,48.59,MEDIUM,"You have ₹1,492.14 in unused benefits. Check your available card benefits and use them when applicable."
+4048508450704760,Cheryl,Melton,90214.94,2843.44,1385.8,1457.64,1554,48.45,MEDIUM,"You have ₹1,457.64 in unused benefits. Check your available card benefits and use them when applicable."
+4635330563105903,Christina,Rose,89649.41,3063.15,1597.86,1465.29,1021,48.44,MEDIUM,"You have ₹1,465.29 in unused benefits. Check your available card benefits and use them when applicable."
+4067137330196900,Christina,Eaton,94741.49,2809.77,1420.7,1389.07,1539,48.4,MEDIUM,"You have ₹1,389.07 in unused benefits. Check your available card benefits and use them when applicable."
+3528407217576457,Patricia,Leach,87850.89,3018.55,1530.63,1487.92,997,48.4,MEDIUM,"You have ₹1,487.92 in unused benefits. Check your available card benefits and use them when applicable."
+4229733778084049,Tyler,Mills,88521.18,2897.99,1436.49,1461.5,1557,48.17,MEDIUM,"You have ₹1,461.50 in unused benefits. Check your available card benefits and use them when applicable."
+4423489490781412,Christopher,Ortega,86401.14,2941.84,1458.17,1483.67,1527,48.05,MEDIUM,"You have ₹1,483.67 in unused benefits. Check your available card benefits and use them when applicable."
+4570636521433188,Christine,Leblanc,90164.46,2918.69,1490.87,1427.82,1025,48.02,MEDIUM,"You have ₹1,427.82 in unused benefits. Check your available card benefits and use them when applicable."
+30103132002433,Stephanie,Middleton,87155.63,3033.87,1574.85,1459.02,1035,47.86,MEDIUM,"You have ₹1,459.02 in unused benefits. Check your available card benefits and use them when applicable."
+4973530368125489546,Mary,Rodriguez,81508.22,3043.14,1512.02,1531.1200000000001,1040,47.74,MEDIUM,"You have ₹1,531.12 in unused benefits. Check your available card benefits and use them when applicable."
+5104807169438134,Regina,Johnston,91377.44,3018.23,1637.6200000000001,1380.61,1033,47.6,MEDIUM,"You have ₹1,380.61 in unused benefits. Check your available card benefits and use them when applicable."
+3565196229855512,Adriana,Harvey,80998.59,2884.72,1361.6200000000001,1523.1,1027,47.52,MEDIUM,"You have ₹1,523.10 in unused benefits. Check your available card benefits and use them when applicable."
+4294040533480516,Gail,Weaver,89198.7,2819.33,1414.33,1405.0,1558,47.51,MEDIUM,"You have ₹1,405.00 in unused benefits. Check your available card benefits and use them when applicable."
+3575540972310993,Rachel,Villarreal,91702.69,2959.4,1596.8,1362.6,1542,47.42,MEDIUM,"You have ₹1,362.60 in unused benefits. Check your available card benefits and use them when applicable."
+4742883543039288059,Cassandra,Sanders,86603.74,2803.87,1389.74,1414.13,1527,47.12,MEDIUM,"You have ₹1,414.13 in unused benefits. Check your available card benefits and use them when applicable."
+4810789809665942990,Julie,Sanchez,89016.68,2700.17,1326.44,1373.73,1544,47.04,MEDIUM,"You have ₹1,373.73 in unused benefits. Check your available card benefits and use them when applicable."
+30092964733035,Jessica,Terry,84424.76,2862.26,1432.46,1429.8,1052,46.9,MEDIUM,"You have ₹1,429.80 in unused benefits. Check your available card benefits and use them when applicable."
+3585740823295298,James,Greene,92856.2,2857.29,1556.68,1300.61,1552,46.78,MEDIUM,"You have ₹1,300.61 in unused benefits. Check your available card benefits and use them when applicable."
+4292743669224718067,Michael,Williams,88388.26,2895.65,1540.4,1355.25,1565,46.65,MEDIUM,"You have ₹1,355.25 in unused benefits. Check your available card benefits and use them when applicable."
+676298633337,Jessica,Werner,88274.34,2664.01,1312.99,1351.02,1528,46.57,MEDIUM,"You have ₹1,351.02 in unused benefits. Check your available card benefits and use them when applicable."
+3554849923339851,John,Hudson,76606.0,2795.39,1301.7,1493.69,1030,46.23,MEDIUM,"You have ₹1,493.69 in unused benefits. Check your available card benefits and use them when applicable."
+6592861994408652,Ashley,Whitehead,85420.46,2692.54,1340.85,1351.69,1509,46.01,MEDIUM,"You have ₹1,351.69 in unused benefits. Check your available card benefits and use them when applicable."
+60416207185,Mary,Diaz,85043.47,2658.68,1306.84,1351.84,1518,45.93,MEDIUM,"You have ₹1,351.84 in unused benefits. Check your available card benefits and use them when applicable."
+4255397449664185994,George,Smith,77174.36,2825.19,1362.17,1463.02,1033,45.92,MEDIUM,"You have ₹1,463.02 in unused benefits. Check your available card benefits and use them when applicable."
+30143535920989,Lisa,Collins,86154.81,2854.02,1527.25,1326.77,1514,45.81,MEDIUM,"You have ₹1,326.77 in unused benefits. Check your available card benefits and use them when applicable."
+6544734391390261,John,Myers,83358.48,2710.91,1353.41,1357.5,1526,45.68,MEDIUM,"You have ₹1,357.50 in unused benefits. Check your available card benefits and use them when applicable."
+3506592072985012,Randy,Murphy,81234.47,2628.23,1241.09,1387.14,1547,45.67,MEDIUM,"You have ₹1,387.14 in unused benefits. Check your available card benefits and use them when applicable."
+38057513087029,Marissa,Clark,82076.18,2712.97,1340.76,1372.21,1510,45.63,MEDIUM,"You have ₹1,372.21 in unused benefits. Check your available card benefits and use them when applicable."
+30364087349027,Samuel,Sandoval,85660.79,2651.19,1345.43,1305.76,1523,45.41,MEDIUM,"You have ₹1,305.76 in unused benefits. Check your available card benefits and use them when applicable."
+2719496466799416,Sheila,Baker,74960.89,2642.14,1186.17,1455.97,1039,45.38,MEDIUM,"You have ₹1,455.97 in unused benefits. Check your available card benefits and use them when applicable."
+4761403817546679245,Diana,Jacobs,83004.06,2642.39,1308.91,1333.48,1553,45.27,MEDIUM,"You have ₹1,333.48 in unused benefits. Check your available card benefits and use them when applicable."
+3567527758368741,Amanda,Vance,75713.26,2582.05,1163.21,1418.84,1018,45.01,MEDIUM,"You have ₹1,418.84 in unused benefits. Check your available card benefits and use them when applicable."
+6011492816282597,Gary,Barnes,82347.89,2619.59,1304.09,1315.5,1551,44.89,MEDIUM,"You have ₹1,315.50 in unused benefits. Check your available card benefits and use them when applicable."
+2222001896600109,Susan,Hernandez,84626.83,2591.77,1312.06,1279.71,1538,44.84,MEDIUM,"You have ₹1,279.71 in unused benefits. Check your available card benefits and use them when applicable."
+30266994494236,Sarah,Foster,81863.49,2681.42,1362.85,1318.57,1507,44.83,MEDIUM,"You have ₹1,318.57 in unused benefits. Check your available card benefits and use them when applicable."
+3529597810116815,Pamela,Curtis,85069.66,2675.11,1410.67,1264.44,1520,44.72,MEDIUM,"You have ₹1,264.44 in unused benefits. Check your available card benefits and use them when applicable."
+30427035050508,John,Chandler,78105.89,2696.09,1334.05,1362.04,1021,44.69,MEDIUM,"You have ₹1,362.04 in unused benefits. Check your available card benefits and use them when applicable."
+38947654498698,Lori,Rodriguez,81897.43,2564.49,1257.56,1306.93,1500,44.68,MEDIUM,"You have ₹1,306.93 in unused benefits. Check your available card benefits and use them when applicable."
+4629451965224809,Karen,Warren,80830.38,2580.2,1275.85,1304.35,1531,44.43,MEDIUM,"You have ₹1,304.35 in unused benefits. Check your available card benefits and use them when applicable."
+3518758680062249,Antonio,Koch,80568.92,2627.57,1322.7,1304.87,1497,44.38,MEDIUM,"You have ₹1,304.87 in unused benefits. Check your available card benefits and use them when applicable."
+4607072969078276,Brenda,Perez,83122.77,2664.69,1402.31,1262.38,1519,44.3,MEDIUM,"You have ₹1,262.38 in unused benefits. Check your available card benefits and use them when applicable."
+378904938837132,Tina,Zimmerman,79674.02,2603.02,1300.36,1302.66,1535,44.17,MEDIUM,"You have ₹1,302.66 in unused benefits. Check your available card benefits and use them when applicable."
+4306586894261180,Renee,Walls,73400.12,2775.22,1396.99,1378.23,1010,43.98,MEDIUM,"You have ₹1,378.23 in unused benefits. Check your available card benefits and use them when applicable."
+676245600876,Ashley,Blanchard,75467.27,2702.17,1363.59,1338.58,1035,43.83,MEDIUM,"You have ₹1,338.58 in unused benefits. Check your available card benefits and use them when applicable."
+348379466427142,Michael,Rowe,73609.54,2594.26,1251.15,1343.11,1025,43.53,MEDIUM,"You have ₹1,343.11 in unused benefits. Check your available card benefits and use them when applicable."
+4390966588600992777,Kyle,Simmons,72839.35,2763.85,1413.18,1350.67,1031,43.48,MEDIUM,"You have ₹1,350.67 in unused benefits. Check your available card benefits and use them when applicable."
+4045036286570100739,Bianca,Scott,74009.05,2725.74,1397.05,1328.69,1009,43.4,MEDIUM,"You have ₹1,328.69 in unused benefits. Check your available card benefits and use them when applicable."
+377895991033232,Kimberly,Myers,76452.88,2652.47,1367.01,1285.46,1033,43.29,MEDIUM,"You have ₹1,285.46 in unused benefits. Check your available card benefits and use them when applicable."
+4969856774088583,Jacqueline,Prince,74212.91,2717.91,1412.69,1305.22,1027,43.12,MEDIUM,"You have ₹1,305.22 in unused benefits. Check your available card benefits and use them when applicable."
+6524376634971418,Jasmine,Foster,72749.28,2506.91,1194.52,1312.39,1029,42.92,MEDIUM,"You have ₹1,312.39 in unused benefits. Check your available card benefits and use them when applicable."
+4306630852918,Maureen,Garza,74507.14,2577.98,1308.94,1269.04,1030,42.67,MEDIUM,"You have ₹1,269.04 in unused benefits. Check your available card benefits and use them when applicable."
+376262134119629,Christopher,Carr,72628.13,2517.97,1241.71,1276.26,1029,42.39,MEDIUM,"You have ₹1,276.26 in unused benefits. Check your available card benefits and use them when applicable."
+4788103653396,Kristin,Williams,72180.26,2504.55,1227.57,1276.98,1002,42.31,MEDIUM,"You have ₹1,276.98 in unused benefits. Check your available card benefits and use them when applicable."
+213113028819344,Melanie,Jimenez,69663.75,2554.24,1250.52,1303.72,1029,42.18,MEDIUM,"You have ₹1,303.72 in unused benefits. Check your available card benefits and use them when applicable."
+180014262259255,Brianna,Page,73771.98,2576.52,1338.99,1237.53,1019,42.08,MEDIUM,"You have ₹1,237.53 in unused benefits. Check your available card benefits and use them when applicable."
+180069253480336,William,Hunter,69336.1,2511.88,1219.67,1292.21,1015,41.96,MEDIUM,"You have ₹1,292.21 in unused benefits. Check your available card benefits and use them when applicable."
+180017442990269,Michelle,Anderson,69761.26,2444.67,1159.63,1285.04,1045,41.94,MEDIUM,"You have ₹1,285.04 in unused benefits. Check your available card benefits and use them when applicable."
+3519232971341141,Michael,Jones,75736.86,2403.1,1209.8,1193.3,1047,41.85,MEDIUM,"You have ₹1,193.30 in unused benefits. Check your available card benefits and use them when applicable."
+3520550088202337,Micheal,Walters,79783.69,2168.01,1039.03,1128.98,989,41.76,MEDIUM,"You have ₹1,128.98 in unused benefits. Check your available card benefits and use them when applicable."
+6596735789587928,Spencer,Williams,68864.07,2500.71,1219.8,1280.91,1022,41.71,MEDIUM,"You have ₹1,280.91 in unused benefits. Check your available card benefits and use them when applicable."
+30143713661454,Nicholas,Thornton,71158.15,2462.11,1214.96,1247.15,1047,41.69,MEDIUM,"You have ₹1,247.15 in unused benefits. Check your available card benefits and use them when applicable."
+4259996134423,Julie,Johnson,70914.95,2293.25,1043.54,1249.71,1026,41.68,MEDIUM,"You have ₹1,249.71 in unused benefits. Check your available card benefits and use them when applicable."
+2512312531485080,John,Mccormick,70895.6,2454.15,1204.32,1249.83,1043,41.68,MEDIUM,"You have ₹1,249.83 in unused benefits. Check your available card benefits and use them when applicable."
+2248348993063230,Jennifer,Scott,73024.94,2636.59,1416.6299999999999,1219.96,1016,41.68,MEDIUM,"You have ₹1,219.96 in unused benefits. Check your available card benefits and use them when applicable."
+4070511711385545,Stephanie,Hopkins,73360.58,2692.26,1486.17,1206.09,985,41.56,MEDIUM,"You have ₹1,206.09 in unused benefits. Check your available card benefits and use them when applicable."
+379897244598068,Frank,Key,70389.31,2493.29,1245.76,1247.53,1041,41.54,MEDIUM,"You have ₹1,247.53 in unused benefits. Check your available card benefits and use them when applicable."
+180046765320457,Jared,Camacho,68863.68,2527.26,1263.28,1263.98,1014,41.47,MEDIUM,"You have ₹1,263.98 in unused benefits. Check your available card benefits and use them when applicable."
+4561892980175,Jacqueline,Allen,69151.67,2384.39,1138.28,1246.11,1019,41.28,MEDIUM,"You have ₹1,246.11 in unused benefits. Check your available card benefits and use them when applicable."
+676118385837,Katelyn,Wise,72423.1,2329.39,1129.73,1199.66,1029,41.28,MEDIUM,"You have ₹1,199.66 in unused benefits. Check your available card benefits and use them when applicable."
+4018105808392773675,Katherine,Love,67455.97,2354.34,1087.84,1266.5,1012,41.22,MEDIUM,"You have ₹1,266.50 in unused benefits. Check your available card benefits and use them when applicable."
+4254074738931278,Gary,Hall,72586.18,2504.94,1313.36,1191.58,1023,41.2,MEDIUM,"You have ₹1,191.58 in unused benefits. Check your available card benefits and use them when applicable."
+2720894374956739,Audrey,Hickman,70590.74,2559.04,1340.03,1219.01,1039,41.18,MEDIUM,"You have ₹1,219.01 in unused benefits. Check your available card benefits and use them when applicable."
+3565423334076143,Nathan,Thomas,66555.1,2400.42,1132.9,1267.52,1042,41.06,MEDIUM,"You have ₹1,267.52 in unused benefits. Check your available card benefits and use them when applicable."
+4601636330889,Mark,Rivera,69600.68,2389.68,1169.33,1220.35,1005,41.01,MEDIUM,"You have ₹1,220.35 in unused benefits. Check your available card benefits and use them when applicable."
+4266200684857219,Joshua,Bryant,73643.43000000001,2293.67,1134.81,1158.86,1026,40.95,MEDIUM,"You have ₹1,158.86 in unused benefits. Check your available card benefits and use them when applicable."
+4822367783500458,Christopher,Farrell,68523.16,2333.44,1105.69,1227.75,1008,40.89,MEDIUM,"You have ₹1,227.75 in unused benefits. Check your available card benefits and use them when applicable."
+502049568400,Daniel,Melton,71884.75,2474.65,1297.57,1177.08,1032,40.86,MEDIUM,"You have ₹1,177.08 in unused benefits. Check your available card benefits and use them when applicable."
+213191402330021,Thomas,Sullivan,73737.51,2194.49,1045.2,1149.29,1571,40.84,MEDIUM,"You have ₹1,149.29 in unused benefits. Check your available card benefits and use them when applicable."
+6011360759745864,Steven,Williams,71655.11,2376.36,1203.76,1172.6,1044,40.75,MEDIUM,"You have ₹1,172.60 in unused benefits. Check your available card benefits and use them when applicable."
+6011382886333463,Martin,Duarte,72526.18,2535.38,1378.86,1156.52,999,40.7,MEDIUM,"You have ₹1,156.52 in unused benefits. Check your available card benefits and use them when applicable."
+4505383113689,Alicia,Hawkins,72668.28,2678.03,1524.8,1153.23,1008,40.68,MEDIUM,"You have ₹1,153.23 in unused benefits. Check your available card benefits and use them when applicable."
+6011305591981276,Daniel,Jones,67435.53,2523.29,1301.25,1222.04,1028,40.6,MEDIUM,"You have ₹1,222.04 in unused benefits. Check your available card benefits and use them when applicable."
+2657850734909997,Alan,Howard,68095.41,2420.14,1209.2,1210.94,1026,40.57,MEDIUM,"You have ₹1,210.94 in unused benefits. Check your available card benefits and use them when applicable."
+377550167323848,Kevin,Walters,68763.18,2457.53,1260.42,1197.11,1036,40.51,MEDIUM,"You have ₹1,197.11 in unused benefits. Check your available card benefits and use them when applicable."
+371284424780634,Jeremy,Moore,67378.83,2353.0,1138.48,1214.52,1028,40.48,MEDIUM,"You have ₹1,214.52 in unused benefits. Check your available card benefits and use them when applicable."
+4740713119940984,Heather,Hines,67901.35,2478.52,1272.98,1205.54,1051,40.46,MEDIUM,"You have ₹1,205.54 in unused benefits. Check your available card benefits and use them when applicable."
+4471568287204,Dakota,Maldonado,67651.48,2409.21,1202.29,1206.92,1050,40.43,MEDIUM,"You have ₹1,206.92 in unused benefits. Check your available card benefits and use them when applicable."
+4657269323674365,Alicia,Mitchell,66347.32,2358.25,1132.53,1225.72,1028,40.43,MEDIUM,"You have ₹1,225.72 in unused benefits. Check your available card benefits and use them when applicable."
+3562679455732797,Amanda,Jones,66859.39,2387.61,1172.07,1215.54,1040,40.39,MEDIUM,"You have ₹1,215.54 in unused benefits. Check your available card benefits and use them when applicable."
+4497913965512794052,Scott,Edwards,70452.96,2362.04,1198.25,1163.79,1036,40.38,MEDIUM,"You have ₹1,163.79 in unused benefits. Check your available card benefits and use them when applicable."
+4220495028289516646,Bethany,Andrade,69491.11,2480.7,1306.91,1173.79,1027,40.33,MEDIUM,"You have ₹1,173.79 in unused benefits. Check your available card benefits and use them when applicable."
+60490596305,Karen,Johnson,73531.44,2317.21,1202.64,1114.57,1010,40.31,MEDIUM,"You have ₹1,114.57 in unused benefits. Check your available card benefits and use them when applicable."
+4599735407877245080,Mary,Myers,66855.58,2494.54,1290.82,1203.72,1008,40.22,MEDIUM,"You have ₹1,203.72 in unused benefits. Check your available card benefits and use them when applicable."
+6011603272871604,Robert,Holland,70910.23,2472.22,1327.79,1144.43,1033,40.2,MEDIUM,"You have ₹1,144.43 in unused benefits. Check your available card benefits and use them when applicable."
+4312133045694601139,Julian,Price,72286.06999999999,2360.5099999999998,1238.32,1122.19,1039,40.17,MEDIUM,"You have ₹1,122.19 in unused benefits. Check your available card benefits and use them when applicable."
+2256234701263057,Christopher,Grimes,69557.95,2452.73,1291.11,1161.62,1038,40.17,MEDIUM,"You have ₹1,161.62 in unused benefits. Check your available card benefits and use them when applicable."
+376012912828093,Nathan,Mayer,65327.34,2273.35,1054.42,1218.93,1012,40.13,MEDIUM,"You have ₹1,218.93 in unused benefits. Check your available card benefits and use them when applicable."
+213153151785052,Rebecca,Conley,72392.82,2242.03,1124.49,1117.54,1544,40.12,MEDIUM,"You have ₹1,117.54 in unused benefits. Check your available card benefits and use them when applicable."
+6011917798331152,William,Johnson,66286.01,2409.14,1209.17,1199.97,1008,40.06,MEDIUM,"You have ₹1,199.97 in unused benefits. Check your available card benefits and use them when applicable."
+6011626928491360,Heather,Roberts,69117.34,2380.54,1221.92,1158.62,1031,40.04,MEDIUM,"You have ₹1,158.62 in unused benefits. Check your available card benefits and use them when applicable."
+3534718226968689,Lisa,Lopez,67864.68,2111.0,935.27,1175.73,1022,40.03,MEDIUM,"You have ₹1,175.73 in unused benefits. Check your available card benefits and use them when applicable."
+580954173374,Jessica,Benitez,65300.62,2336.45,1126.45,1210.0,1034,40.0,MEDIUM,"You have ₹1,210.00 in unused benefits. Check your available card benefits and use them when applicable."
+340103199302564,Sophia,Dickson,69801.54,2458.71,1314.26,1144.45,1044,39.98,LOW,"You have ₹1,144.45 in unused benefits. Keep track of your available benefits."
+180046165512893,Erica,Walker,65509.08,2401.27,1199.29,1201.98,1046,39.93,LOW,"You have ₹1,201.98 in unused benefits. Keep track of your available benefits."
+6540981358631302,Bryan,Torres,65449.04,2363.74,1161.44,1202.3,1034,39.92,LOW,"You have ₹1,202.30 in unused benefits. Keep track of your available benefits."
+6011681934117244,Kaitlyn,Newman,69346.22,2285.28,1140.26,1145.02,1039,39.9,LOW,"You have ₹1,145.02 in unused benefits. Keep track of your available benefits."
+3558881852140592,Christopher,Holt,68894.66,2330.38,1179.29,1151.09,1052,39.89,LOW,"You have ₹1,151.09 in unused benefits. Keep track of your available benefits."
+180046617132290,Erika,Mason,68061.34,2353.07,1190.84,1162.23,1024,39.88,LOW,"You have ₹1,162.23 in unused benefits. Keep track of your available benefits."
+4952583804639909,Patricia,Rodriguez,66986.42,2293.33,1120.97,1172.36,1002,39.81,LOW,"You have ₹1,172.36 in unused benefits. Keep track of your available benefits."
+3597337756918966,Linda,Gonzalez,66615.58,2452.5,1275.86,1176.64,1027,39.8,LOW,"You have ₹1,176.64 in unused benefits. Keep track of your available benefits."
+341283058448499,Mario,Johns,63007.03,2224.99,999.57,1225.42,1046,39.76,LOW,"You have ₹1,225.42 in unused benefits. Keep track of your available benefits."
+4383521454815,John,Robertson,72478.21,2245.69,1162.76,1082.93,1041,39.66,LOW,"You have ₹1,082.93 in unused benefits. Keep track of your available benefits."
+4658117080136,Dwayne,Martinez,72836.85,2330.37,1262.55,1067.82,1004,39.52,LOW,"You have ₹1,067.82 in unused benefits. Keep track of your available benefits."
+30376238035123,Cynthia,Davis,66808.57,2211.98,1062.41,1149.57,1043,39.46,LOW,"You have ₹1,149.57 in unused benefits. Keep track of your available benefits."
+4467456915153312231,Rita,Myers,65695.78,2340.76,1183.43,1157.33,1026,39.34,LOW,"You have ₹1,157.33 in unused benefits. Keep track of your available benefits."
+371034293500716,Jeremy,Jones,68795.25,2346.31,1233.84,1112.47,1028,39.33,LOW,"You have ₹1,112.47 in unused benefits. Keep track of your available benefits."
+4195740185974,Benjamin,Robinson,63451.69,2332.33,1153.3700000000001,1178.96,1023,39.2,LOW,"You have ₹1,178.96 in unused benefits. Keep track of your available benefits."
+4225990116481262579,Brian,Simpson,64381.29,2316.15,1151.56,1164.59,1032,39.18,LOW,"You have ₹1,164.59 in unused benefits. Keep track of your available benefits."
+4957924165498,Alan,Parsons,69216.93,2236.48,1141.65,1094.83,1045,39.17,LOW,"You have ₹1,094.83 in unused benefits. Keep track of your available benefits."
+4897067971111209737,Randy,Wood,69330.82,2073.61,983.32,1090.29,1038,39.13,LOW,"You have ₹1,090.29 in unused benefits. Keep track of your available benefits."
+4003771737807706,Danielle,Hayden,69602.28,2245.74,1162.26,1083.48,1013,39.09,LOW,"You have ₹1,083.48 in unused benefits. Keep track of your available benefits."
+30546453310167,Nicholas,Tran,69899.01,2500.79,1423.4,1077.39,1000,39.06,LOW,"You have ₹1,077.39 in unused benefits. Keep track of your available benefits."
+4427805710168,Michelle,Rodriguez,66059.67,2185.95,1056.86,1129.09,1538,39.02,LOW,"You have ₹1,129.09 in unused benefits. Keep track of your available benefits."
+676248282243,Amanda,Wheeler,65173.73,2257.33,1122.29,1135.04,1027,38.93,LOW,"You have ₹1,135.04 in unused benefits. Keep track of your available benefits."
+4428780983793657331,Richard,Waters,65133.0,2190.47,1056.98,1133.49,998,38.9,LOW,"You have ₹1,133.49 in unused benefits. Keep track of your available benefits."
+4562827002127,Christopher,Johnson,70766.39,2123.51,1074.8,1048.71,1069,38.84,LOW,"You have ₹1,048.71 in unused benefits. Keep track of your available benefits."
+4670613943676271,Bianca,Novak,67254.11,2279.8,1187.21,1092.59,1027,38.75,LOW,"You have ₹1,092.59 in unused benefits. Keep track of your available benefits."
+3528231451607350,Lauren,Moreno,66081.09,2259.25,1152.97,1106.28,1047,38.7,LOW,"You have ₹1,106.28 in unused benefits. Keep track of your available benefits."
+3513506355699497,Sarah,Adams,64291.24,2281.28,1150.66,1130.62,1054,38.69,LOW,"You have ₹1,130.62 in unused benefits. Keep track of your available benefits."
+370348764075623,Christopher,Gomez,67748.76,2365.43,1287.55,1077.88,1009,38.64,LOW,"You have ₹1,077.88 in unused benefits. Keep track of your available benefits."
+370818583810103,John,Davis,68339.49,2093.26,1029.03,1064.23,1002,38.57,LOW,"You have ₹1,064.23 in unused benefits. Keep track of your available benefits."
+30248898834493,Michael,Rodriguez,64885.16,2169.33,1059.25,1110.08,1025,38.52,LOW,"You have ₹1,110.08 in unused benefits. Keep track of your available benefits."
+30344654314976,Christine,Johnson,63105.0,2211.65,1078.28,1133.37,1023,38.49,LOW,"You have ₹1,133.37 in unused benefits. Keep track of your available benefits."
+6550399784335736,Harry,Mckee,66847.29,2125.13,1046.94,1078.19,1027,38.46,LOW,"You have ₹1,078.19 in unused benefits. Keep track of your available benefits."
+343819048608995,Shelby,Cannon,64559.55,2263.57,1155.8700000000001,1107.7,1045,38.42,LOW,"You have ₹1,107.70 in unused benefits. Keep track of your available benefits."
+378858024506425,Debra,Eaton,62961.83,2249.29,1126.42,1122.87,1035,38.31,LOW,"You have ₹1,122.87 in unused benefits. Keep track of your available benefits."
+6011252220172077,Melvin,Wright,71643.54,1949.55,952.82,996.73,994,38.28,LOW,You have ₹996.73 in unused benefits. Keep track of your available benefits.
+4451438912406400,Cheryl,Morgan,72664.38,1902.34,923.89,978.45,993,38.23,LOW,You have ₹978.45 in unused benefits. Keep track of your available benefits.
+4922710831011201,Heather,Chase,69209.21,2176.77,1150.46,1026.31,1009,38.21,LOW,"You have ₹1,026.31 in unused benefits. Keep track of your available benefits."
+4410582919485061752,David,Cole,62974.69,2224.16,1121.23,1102.93,1013,38.04,LOW,"You have ₹1,102.93 in unused benefits. Keep track of your available benefits."
+343472729187663,Gloria,Wallace,68540.26,2427.74,1404.91,1022.83,1025,38.03,LOW,"You have ₹1,022.83 in unused benefits. Keep track of your available benefits."
+345060451158891,Brian,Perez,64385.27,2187.3,1105.0,1082.3,1031,38.03,LOW,"You have ₹1,082.30 in unused benefits. Keep track of your available benefits."
+3546674063249004,Jordan,May,65084.62,2105.84,1034.21,1071.63,1034,38.02,LOW,"You have ₹1,071.63 in unused benefits. Keep track of your available benefits."
+213114122496591,Jeremy,Perry,63491.1,2165.62,1077.7,1087.92,1024,37.93,LOW,"You have ₹1,087.92 in unused benefits. Keep track of your available benefits."
+180081032825079,Connie,Carroll,64062.22,2046.31,967.09,1079.22,1039,37.92,LOW,"You have ₹1,079.22 in unused benefits. Keep track of your available benefits."
+4311368326621416041,Phillip,Delacruz,64490.73,2194.07,1121.05,1073.02,1041,37.92,LOW,"You have ₹1,073.02 in unused benefits. Keep track of your available benefits."
+3533177016567295,Derek,Bentley,64238.11,2073.51,1002.52,1070.99,1038,37.84,LOW,"You have ₹1,070.99 in unused benefits. Keep track of your available benefits."
+2285066385084291,Richard,Brown,65050.94,2191.94,1134.59,1057.35,1021,37.81,LOW,"You have ₹1,057.35 in unused benefits. Keep track of your available benefits."
+375904527651269,Ryan,Cook,62451.65,2202.27,1114.59,1087.68,1015,37.72,LOW,"You have ₹1,087.68 in unused benefits. Keep track of your available benefits."
+4006047418382,Robert,Sanchez,65550.62,2072.84,1033.48,1039.36,1009,37.66,LOW,"You have ₹1,039.36 in unused benefits. Keep track of your available benefits."
+374238209524200,Daniel,Martinez,63569.79,2092.92,1030.79,1062.13,1045,37.58,LOW,"You have ₹1,062.13 in unused benefits. Keep track of your available benefits."
+6528911529051375,Diane,Smith,67399.06,2282.37,1277.42,1004.95,1055,37.55,LOW,"You have ₹1,004.95 in unused benefits. Keep track of your available benefits."
+676148621961,Jennifer,Vega,67262.78,2166.91,1160.69,1006.22,1034,37.54,LOW,"You have ₹1,006.22 in unused benefits. Keep track of your available benefits."
+4651007077623147,Andrea,Lewis,64567.24,2186.19,1145.26,1040.93,1040,37.49,LOW,"You have ₹1,040.93 in unused benefits. Keep track of your available benefits."
+4428154703770710,Brittany,Guerra,61387.8,2095.2,1017.74,1077.46,1047,37.36,LOW,"You have ₹1,077.46 in unused benefits. Keep track of your available benefits."
+4859525594182537,Rebecca,Farley,64482.58,1971.31,940.79,1030.52,1039,37.32,LOW,"You have ₹1,030.52 in unused benefits. Keep track of your available benefits."
+30371006069917,Robert,James,61010.45,2072.81,994.84,1077.97,1014,37.29,LOW,"You have ₹1,077.97 in unused benefits. Keep track of your available benefits."
+3599237318576484,Jessica,Smith,61689.8,2077.84,1015.61,1062.23,1058,37.21,LOW,"You have ₹1,062.23 in unused benefits. Keep track of your available benefits."
+501831082224,Corey,Jones,62874.97,2073.38,1037.13,1036.25,1026,37.08,LOW,"You have ₹1,036.25 in unused benefits. Keep track of your available benefits."
+2356276337669917,Benjamin,Harris,66167.3,2030.15,1043.5,986.65,1016,37.05,LOW,You have ₹986.65 in unused benefits. Keep track of your available benefits.
+6011231546538393,Johnny,Bennett,62659.8,1999.66,965.39,1034.27,1047,37.01,LOW,"You have ₹1,034.27 in unused benefits. Keep track of your available benefits."
+6592243974328236,Philip,Hart,66377.33,2086.08,1106.52,979.56,1012,36.99,LOW,You have ₹979.56 in unused benefits. Keep track of your available benefits.
+371985236239474,Benjamin,Martin,65178.73,2082.76,1086.41,996.35,1010,36.98,LOW,You have ₹996.35 in unused benefits. Keep track of your available benefits.
+3517814635263522,William,Cannon,65383.83,2127.06,1140.36,986.7,1021,36.89,LOW,You have ₹986.70 in unused benefits. Keep track of your available benefits.
+213120463918358,Willie,Jordan,63010.83,2083.68,1063.36,1020.32,1038,36.89,LOW,"You have ₹1,020.32 in unused benefits. Keep track of your available benefits."
+3508104404056005,Michael,Fisher,62763.73,2045.4,1021.6,1023.8,1039,36.89,LOW,"You have ₹1,023.80 in unused benefits. Keep track of your available benefits."
+30242921189660,Dalton,Jones,63523.23,2097.98,1087.41,1010.57,1028,36.85,LOW,"You have ₹1,010.57 in unused benefits. Keep track of your available benefits."
+4839043708100390,Meredith,Campbell,72201.37,1826.29,943.57,882.72,1001,36.8,LOW,You have ₹882.72 in unused benefits. Keep track of your available benefits.
+4358137750029944984,Dawn,Stephens,64295.17,2039.6,1045.5,994.1,1055,36.78,LOW,You have ₹994.10 in unused benefits. Keep track of your available benefits.
+4239436242473,James,Leon,63456.94,2021.65,1019.75,1001.9,1049,36.72,LOW,"You have ₹1,001.90 in unused benefits. Keep track of your available benefits."
+180056173248083,Larry,Warner,59204.85,2033.12,986.8,1046.32,1029,36.49,LOW,"You have ₹1,046.32 in unused benefits. Keep track of your available benefits."
+3564182536169293,Brenda,Johnson,59993.09,2024.02,999.84,1024.18,1003,36.34,LOW,"You have ₹1,024.18 in unused benefits. Keep track of your available benefits."
+676309913934,Robert,Martinez,59589.16,1999.19,969.88,1029.31,1048,36.33,LOW,"You have ₹1,029.31 in unused benefits. Keep track of your available benefits."
+4961003488432306,Stacy,Walsh,60659.69,2064.91,1052.08,1012.83,1026,36.31,LOW,"You have ₹1,012.83 in unused benefits. Keep track of your available benefits."
+4996263498048679,Kendra,King,61957.73,2063.72,1074.05,989.67,1031,36.25,LOW,You have ₹989.67 in unused benefits. Keep track of your available benefits.
+3597926034019603,Derrick,Flores,63416.409999999996,1903.37,940.57,962.8,1049,36.16,LOW,You have ₹962.80 in unused benefits. Keep track of your available benefits.
+213186880359195,Craig,Franco,56480.77,2128.14,1067.99,1060.15,535,36.14,LOW,"You have ₹1,060.15 in unused benefits. Keep track of your available benefits."
+4555104582813474,Chris,Daniel,56960.19,2121.18,1069.45,1051.73,505,36.12,LOW,"You have ₹1,051.73 in unused benefits. Keep track of your available benefits."
+4509922033272157,Monica,West,64549.63,2090.31,1153.99,936.32,1046,36.02,LOW,You have ₹936.32 in unused benefits. Keep track of your available benefits.
+4933461930348832,Richard,Carter,62358.19,2016.03,1051.54,964.49,1020,35.97,LOW,You have ₹964.49 in unused benefits. Keep track of your available benefits.
+3573386445588324,Stephanie,Murphy,60812.64,1969.14,992.56,976.58,1024,35.83,LOW,You have ₹976.58 in unused benefits. Keep track of your available benefits.
+4063094974360571498,Patricia,Mendoza,59244.61,2013.19,1023.05,990.14,1001,35.71,LOW,You have ₹990.14 in unused benefits. Keep track of your available benefits.
+4917187576956394,Joel,Rivera,58879.42,2002.77,1010.11,992.66,990,35.67,LOW,You have ₹992.66 in unused benefits. Keep track of your available benefits.
+4433091568498503,Linda,Davis,48947.1,2008.32,885.3100000000001,1123.01,513,35.51,LOW,"You have ₹1,123.01 in unused benefits. Keep track of your available benefits."
+4599285557366057,Mary,Williams,66229.55,1706.11,841.5,864.61,972,35.35,LOW,You have ₹864.61 in unused benefits. Keep track of your available benefits.
+4501449508569485,Paul,Wade,55861.09,2012.9,1000.01,1012.89,518,35.35,LOW,"You have ₹1,012.89 in unused benefits. Keep track of your available benefits."
+4279161831637,Lisa,Hendrix,60683.46,1897.1200000000001,962.98,934.14,1006,35.21,LOW,You have ₹934.14 in unused benefits. Keep track of your available benefits.
+6502195877055606,Nathan,Byrd,54841.77,2057.51,1042.25,1015.26,521,35.18,LOW,"You have ₹1,015.26 in unused benefits. Keep track of your available benefits."
+5456712664803820,Pamela,Matthews,58259.94,2035.57,1070.03,965.54,1024,35.17,LOW,You have ₹965.54 in unused benefits. Keep track of your available benefits.
+60427851591,Bradley,Martinez,59129.61,2037.89,1087.22,950.67,528,35.14,LOW,You have ₹950.67 in unused benefits. Keep track of your available benefits.
+2450829271795901,Timothy,Kirby,60866.51,1975.1299999999999,1051.1,924.03,1041,35.11,LOW,You have ₹924.03 in unused benefits. Keep track of your available benefits.
+30487648872433,Stephanie,Crane,58114.9,1963.44,1005.29,958.15,1029,35.04,LOW,You have ₹958.15 in unused benefits. Keep track of your available benefits.
+341542810616333,Billy,Mcdonald,56944.93,1952.58,986.6,965.98,1005,34.91,LOW,You have ₹965.98 in unused benefits. Keep track of your available benefits.
+4666314527820883145,Guy,Thompson,54451.96,1975.42,976.04,999.38,520,34.88,LOW,You have ₹999.38 in unused benefits. Keep track of your available benefits.
+4561368699336875,Pamela,Lewis,56561.51,1844.08,886.55,957.53,1046,34.72,LOW,You have ₹957.53 in unused benefits. Keep track of your available benefits.
+4129767952109660,Cheryl,Ballard,56911.06,1845.05,898.13,946.92,1031,34.64,LOW,You have ₹946.92 in unused benefits. Keep track of your available benefits.
+4879265611163287,Collin,Brown,53958.96,2001.85,1015.54,986.3100000000001,521,34.6,LOW,You have ₹986.31 in unused benefits. Keep track of your available benefits.
+630471368021,George,Floyd,53668.33,2016.03,1028.21,987.82,529,34.56,LOW,You have ₹987.82 in unused benefits. Keep track of your available benefits.
+4661996144291811856,Linda,Park,58850.06,1905.5,1002.85,902.65,1026,34.41,LOW,You have ₹902.65 in unused benefits. Keep track of your available benefits.
+4710792708725663,Justin,Bell,59201.94,1812.78,920.88,891.9,1014,34.33,LOW,You have ₹891.90 in unused benefits. Keep track of your available benefits.
+4713464490314802,Wesley,Parker,50756.25,1902.46,897.24,1005.22,533,34.22,LOW,"You have ₹1,005.22 in unused benefits. Keep track of your available benefits."
+371284100299909,Hannah,Thomas,58459.33,1847.94,963.76,884.18,1023,34.07,LOW,You have ₹884.18 in unused benefits. Keep track of your available benefits.
+4308156300921054,William,Marshall,53053.08,1925.49,966.42,959.07,504,34.04,LOW,You have ₹959.07 in unused benefits. Keep track of your available benefits.
+213186334552049,Andrea,Perkins,56309.85,1803.26,899.21,904.05,1037,33.92,LOW,You have ₹904.05 in unused benefits. Keep track of your available benefits.
+4492491748959010,Jonathan,Byrd,53862.05,1916.39,989.3,927.09,509,33.75,LOW,You have ₹927.09 in unused benefits. Keep track of your available benefits.
+4653178848915023204,Robert,Hall,57935.15,1776.88,908.12,868.76,1007,33.75,LOW,You have ₹868.76 in unused benefits. Keep track of your available benefits.
+3529597930342630,Melissa,Rodriguez,56258.21,1859.92,973.11,886.81,1036,33.67,LOW,You have ₹886.81 in unused benefits. Keep track of your available benefits.
+4481131401752,Frank,Foster,54942.32,1851.73,946.09,905.64,1024,33.67,LOW,You have ₹905.64 in unused benefits. Keep track of your available benefits.
+565399283797,Anthony,Allen,53662.05,1845.18,923.48,921.7,521,33.64,LOW,You have ₹921.70 in unused benefits. Keep track of your available benefits.
+3583293909206278,Deborah,Fisher,55138.7,1801.79,903.64,898.15,1011,33.6,LOW,You have ₹898.15 in unused benefits. Keep track of your available benefits.
+2610529083834453,Tanya,Dickerson,54186.16,1732.43,821.35,911.08,537,33.59,LOW,You have ₹911.08 in unused benefits. Keep track of your available benefits.
+2454076758463217,Robert,Andrade,49153.96,1770.09,787.96,982.13,521,33.58,LOW,You have ₹982.13 in unused benefits. Keep track of your available benefits.
+4104312520615374,Brooke,Rodriguez,58222.95,1661.68,812.07,849.61,1014,33.54,LOW,You have ₹849.61 in unused benefits. Keep track of your available benefits.
+3577794103155425,Mary,Humphrey,55381.0,1740.39,851.29,889.1,998,33.52,LOW,You have ₹889.10 in unused benefits. Keep track of your available benefits.
+3554818239968984,Cory,Thomas,53291.88,1868.52,955.87,912.65,524,33.44,LOW,You have ₹912.65 in unused benefits. Keep track of your available benefits.
+4348786085525522,John,Nichols,51459.73,1814.38,875.64,938.74,503,33.43,LOW,You have ₹938.74 in unused benefits. Keep track of your available benefits.
+676234256292,David,Vasquez,49441.2,1836.44,873.37,963.07,508,33.37,LOW,You have ₹963.07 in unused benefits. Keep track of your available benefits.
+6011149206456997,Jeffrey,White,53710.98,1977.77,1079.95,897.82,531,33.31,LOW,You have ₹897.82 in unused benefits. Keep track of your available benefits.
+213198837352314,John,Vega,52621.13,1835.15,937.35,897.8,497,33.09,LOW,You have ₹897.80 in unused benefits. Keep track of your available benefits.
+581508178315,Michael,Vargas,48899.14,1770.96,825.4,945.56,503,33.02,LOW,You have ₹945.56 in unused benefits. Keep track of your available benefits.
+3576281490078437,Chris,Dixon,48451.08,1810.43,872.88,937.55,516,32.82,LOW,You have ₹937.55 in unused benefits. Keep track of your available benefits.
+3563837241599446,Timothy,Simmons,56340.33,1913.39,1097.54,815.85,1014,32.69,LOW,You have ₹815.85 in unused benefits. Keep track of your available benefits.
+3540017235499519,Lawrence,Frost,49012.3,1775.51,859.17,916.34,520,32.63,LOW,You have ₹916.34 in unused benefits. Keep track of your available benefits.
+4244953610136705533,Christopher,Odom,48605.65,1836.73,921.31,915.42,516,32.54,LOW,You have ₹915.42 in unused benefits. Keep track of your available benefits.
+4103158249977,Christopher,Adkins,46891.42,1753.59,833.11,920.48,506,32.27,LOW,You have ₹920.48 in unused benefits. Keep track of your available benefits.
+60423098130,Jason,Gray,58673.630000000005,2457.74,1707.66,750.08,510,32.24,LOW,You have ₹750.08 in unused benefits. Keep track of your available benefits.
+6501313409525696,Carrie,Lewis,52042.76,1730.62,892.57,838.05,537,32.14,LOW,You have ₹838.05 in unused benefits. Keep track of your available benefits.
+676275912597,Edward,Hensley,50631.83,1890.41,1036.68,853.73,529,32.08,LOW,You have ₹853.73 in unused benefits. Keep track of your available benefits.
+5154903938030655,Felicia,Combs,50758.74,1749.01,913.5,835.51,529,31.85,LOW,You have ₹835.51 in unused benefits. Keep track of your available benefits.
+2227671554547514,Angie,Jones,50388.53,1707.29,872.0699999999999,835.22,545,31.77,LOW,You have ₹835.22 in unused benefits. Keep track of your available benefits.
+6011381817520024,Kristen,Allen,50598.71,1709.73,893.4399999999999,816.29,995,31.55,LOW,You have ₹816.29 in unused benefits. Keep track of your available benefits.
+4518350514020532,Christopher,Gregory,51155.92,1667.24,866.1,801.14,1006,31.45,LOW,You have ₹801.14 in unused benefits. Keep track of your available benefits.
+3550554389581384,Ryan,Foster,50040.01,1750.96,944.43,806.53,527,31.3,LOW,You have ₹806.53 in unused benefits. Keep track of your available benefits.
+3541554378551366,Brianna,Wilson,45399.95,1608.79,736.46,872.33,544,31.29,LOW,You have ₹872.33 in unused benefits. Keep track of your available benefits.
+180068353086472,Melissa,Flores,47986.52,1659.98,854.34,805.64,510,30.88,LOW,You have ₹805.64 in unused benefits. Keep track of your available benefits.
+676314217768,Ellen,Carrillo,46818.29,1649.92,843.53,806.39,522,30.65,LOW,You have ₹806.39 in unused benefits. Keep track of your available benefits.
+4026222041577,Debbie,Payne,47702.77,1596.2,803.36,792.84,522,30.64,LOW,You have ₹792.84 in unused benefits. Keep track of your available benefits.
+3579200383632826,Tyler,Small,46174.77,1669.36,855.98,813.38,519,30.62,LOW,You have ₹813.38 in unused benefits. Keep track of your available benefits.
+4044436772018844508,Amy,Abbott,44727.13,1563.4,738.84,824.5600000000001,517,30.49,LOW,You have ₹824.56 in unused benefits. Keep track of your available benefits.
+6592074504369261,Amanda,Molina,45803.46,1581.15,774.15,807.0,491,30.46,LOW,You have ₹807.00 in unused benefits. Keep track of your available benefits.
+213107169859697,Megan,Fernandez,48657.73,1565.31,812.67,752.64,514,30.27,LOW,You have ₹752.64 in unused benefits. Keep track of your available benefits.
+378006354724784,Christopher,Matthews,46140.49,1663.44,889.44,774.0,514,30.06,LOW,You have ₹774.00 in unused benefits. Keep track of your available benefits.
+675961917837,Christopher,Cummings,47073.26,1750.22,991.37,758.85,540,30.04,LOW,You have ₹758.85 in unused benefits. Keep track of your available benefits.
+676326610042,Jacqueline,Caldwell,46610.43,1546.24,787.33,758.91,504,29.95,LOW,You have ₹758.91 in unused benefits. Keep track of your available benefits.
+3513285035244624,Ariana,Campbell,43715.5,1521.27,731.69,789.58,529,29.8,LOW,You have ₹789.58 in unused benefits. Keep track of your available benefits.
+180084695172649,Holly,Mann,46920.5,1497.63,768.65,728.98,503,29.59,LOW,You have ₹728.98 in unused benefits. Keep track of your available benefits.
+346208242862904,Tabitha,Reyes,43637.6,1496.21,724.06,772.15,528,29.54,LOW,You have ₹772.15 in unused benefits. Keep track of your available benefits.
+4226219726886852999,Jessica,Bell,42110.65,1559.42,772.43,786.99,508,29.44,LOW,You have ₹786.99 in unused benefits. Keep track of your available benefits.
+36192615525683,Susan,Garcia,46320.909999999996,1521.22,797.53,723.6899999999999,506,29.4,LOW,You have ₹723.69 in unused benefits. Keep track of your available benefits.
+375237305371366,David,Erickson,42992.96,1417.77,663.15,754.62,536,29.16,LOW,You have ₹754.62 in unused benefits. Keep track of your available benefits.
+4789911625179723,Dorothy,Zuniga,40377.22,1443.14,672.46,770.68,502,28.86,LOW,You have ₹770.68 in unused benefits. Keep track of your available benefits.
+30408301059761,Brandon,Pittman,55550.759999999995,2310.68,1761.6999999999998,548.98,520,28.8,LOW,You have ₹548.98 in unused benefits. Keep track of your available benefits.
+6526777409109795,Michael,Garner,39215.53,1430.22,650.21,780.01,499,28.76,LOW,You have ₹780.01 in unused benefits. Keep track of your available benefits.
+2358122155477959,Mike,Tran,40581.05,1529.28,770.2,759.08,536,28.74,LOW,You have ₹759.08 in unused benefits. Keep track of your available benefits.
+6593939509150446,Margaret,Ward,43100.12,1476.59,754.16,722.43,501,28.73,LOW,You have ₹722.43 in unused benefits. Keep track of your available benefits.
+3561212938177173,Jose,Campbell,43472.38,1391.43,674.99,716.4399999999999,530,28.72,LOW,You have ₹716.44 in unused benefits. Keep track of your available benefits.
+2268221587779419,Peggy,Berry,44063.55,1441.32,735.0,706.32,500,28.7,LOW,You have ₹706.32 in unused benefits. Keep track of your available benefits.
+6526955903501879,Jennifer,Scott,40193.43,1489.78,734.89,754.89,542,28.61,LOW,You have ₹754.89 in unused benefits. Keep track of your available benefits.
+6539653032686894,Samuel,Short,38819.24,1389.62,625.81,763.81,554,28.46,LOW,You have ₹763.81 in unused benefits. Keep track of your available benefits.
+4116554952971686,Bridget,Bowen,40000.86,1481.73,740.16,741.57,513,28.38,LOW,You have ₹741.57 in unused benefits. Keep track of your available benefits.
+30011465039817,Lisa,Garcia,43939.45,1372.43,699.13,673.3,501,28.21,LOW,You have ₹673.30 in unused benefits. Keep track of your available benefits.
+38544312728630,Veronica,Burton,40982.45,1407.9,694.45,713.45,518,28.18,LOW,You have ₹713.45 in unused benefits. Keep track of your available benefits.
+6011581063717667,Jerry,Perkins,41249.909999999996,1372.06,666.54,705.52,516,28.13,LOW,You have ₹705.52 in unused benefits. Keep track of your available benefits.
+3598895972308782,Kenneth,Richards,36616.72,1477.54,713.63,763.91,504,28.02,LOW,You have ₹763.91 in unused benefits. Keep track of your available benefits.
+3583093681934489,Hannah,Knight,43387.62,1415.76,749.17,666.59,521,28.01,LOW,You have ₹666.59 in unused benefits. Keep track of your available benefits.
+30434173205605,Kylie,Kirby,40345.98,1222.42,514.44,707.98,502,27.98,LOW,You have ₹707.98 in unused benefits. Keep track of your available benefits.
+30373802285317,Nicholas,Osborne,38739.48,1334.76,606.69,728.07,529,27.94,LOW,You have ₹728.07 in unused benefits. Keep track of your available benefits.
+3544606805704278,Carolyn,Thomas,41256.8,1333.38,644.97,688.41,533,27.89,LOW,You have ₹688.41 in unused benefits. Keep track of your available benefits.
+6569097840281287,Steven,Johnson,40403.15,1333.75,639.48,694.27,501,27.8,LOW,You have ₹694.27 in unused benefits. Keep track of your available benefits.
+4124536010991657,Sydney,Montoya,41810.7,1340.37,667.56,672.81,527,27.78,LOW,You have ₹672.81 in unused benefits. Keep track of your available benefits.
+4725837176265195730,Elizabeth,Mckee,41474.15,1442.67,768.13,674.54,501,27.74,LOW,You have ₹674.54 in unused benefits. Keep track of your available benefits.
+4600155880464,Charles,Copeland,39743.77,1386.18,693.68,692.5,535,27.64,LOW,You have ₹692.50 in unused benefits. Keep track of your available benefits.
+6011393492413821,Natalie,Watson,42477.19,1329.33,678.84,650.49,521,27.6,LOW,You have ₹650.49 in unused benefits. Keep track of your available benefits.
+3531606252458308,Juan,Taylor,39143.85,1364.04,676.87,687.17,519,27.45,LOW,You have ₹687.17 in unused benefits. Keep track of your available benefits.
+4855853415727304322,Justin,Aguilar,38589.07,1356.12,668.11,688.01,511,27.35,LOW,You have ₹688.01 in unused benefits. Keep track of your available benefits.
+3572976568630035,William,Lopez,37792.94,1293.99,598.32,695.67,530,27.3,LOW,You have ₹695.67 in unused benefits. Keep track of your available benefits.
+36890292963032,Kimberly,Webb,37455.69,1279.76,582.08,697.68,514,27.26,LOW,You have ₹697.68 in unused benefits. Keep track of your available benefits.
+3581130339108561,Gregory,Wood,39798.32,1636.59,978.19,658.4,511,27.18,LOW,You have ₹658.40 in unused benefits. Keep track of your available benefits.
+4260059589824237,Aaron,Rogers,38418.91,1293.31,622.33,670.98,508,27.08,LOW,You have ₹670.98 in unused benefits. Keep track of your available benefits.
+6526448584969862,Nathan,Stewart,39472.46,1215.15,560.85,654.3,519,27.05,LOW,You have ₹654.30 in unused benefits. Keep track of your available benefits.
+6011706277606006,Scott,Sullivan,40156.85,1298.21,670.02,628.19,528,26.83,LOW,You have ₹628.19 in unused benefits. Keep track of your available benefits.
+4171397999167005,Ashley,Mcdonald,37053.81,1336.5,668.04,668.46,510,26.77,LOW,You have ₹668.46 in unused benefits. Keep track of your available benefits.
+4980323467523543940,Patrick,Massey,39600.18,1274.71,649.08,625.63,532,26.68,LOW,You have ₹625.63 in unused benefits. Keep track of your available benefits.
+2260801330657968,Monique,Fox,39271.48,1292.92,665.75,627.17,519,26.63,LOW,You have ₹627.17 in unused benefits. Keep track of your available benefits.
+3562264947797243,Anthony,Velasquez,41043.7,1200.79,599.13,601.66,525,26.63,LOW,You have ₹601.66 in unused benefits. Keep track of your available benefits.
+2284059275940012,Thomas,Mathis,35213.91,1318.87,636.5,682.37,503,26.6,LOW,You have ₹682.37 in unused benefits. Keep track of your available benefits.
+4396682467723,Scott,Cole,38256.73,1286.9,650.37,636.53,524,26.56,LOW,You have ₹636.53 in unused benefits. Keep track of your available benefits.
+342035762534413,Jennifer,Carrillo,42076.58,1126.51,552.87,573.64,510,26.45,LOW,You have ₹573.64 in unused benefits. Keep track of your available benefits.
+3598634130286287,David,Hughes,39469.62,1170.78,562.75,608.03,517,26.41,LOW,You have ₹608.03 in unused benefits. Keep track of your available benefits.
+4425161475596168,Brooke,Fisher,36411.49,1278.74,627.65,651.09,506,26.4,LOW,You have ₹651.09 in unused benefits. Keep track of your available benefits.
+4633065159406313,Jasmine,Wade,45066.67,1535.64,1009.38,526.26,550,26.38,LOW,You have ₹526.26 in unused benefits. Keep track of your available benefits.
+2280870154157385,Katherine,Cooper,38040.13,1284.6,658.76,625.84,524,26.37,LOW,You have ₹625.84 in unused benefits. Keep track of your available benefits.
+376944481517097,Tiffany,Stephens,37386.77,1323.51,690.51,633.0,529,26.34,LOW,You have ₹633.00 in unused benefits. Keep track of your available benefits.
+4440581794652,Karen,Cooper,37687.01,1250.15,621.78,628.37,523,26.33,LOW,You have ₹628.37 in unused benefits. Keep track of your available benefits.
+374821819075109,Zachary,Boone,36718.81,1343.38,705.86,637.52,495,26.27,LOW,You have ₹637.52 in unused benefits. Keep track of your available benefits.
+3597980945245815,Mark,Allen,33773.59,1249.6299999999999,570.66,678.97,520,26.26,LOW,You have ₹678.97 in unused benefits. Keep track of your available benefits.
+4986925034905735,Erika,Gonzalez,36203.1,1269.42,628.84,640.58,503,26.21,LOW,You have ₹640.58 in unused benefits. Keep track of your available benefits.
+3536918668124647,Michelle,Juarez,37982.31,1355.4,741.1,614.3,519,26.2,LOW,You have ₹614.30 in unused benefits. Keep track of your available benefits.
+2318062975163331,William,Martinez,36575.16,1379.33,749.01,630.32,508,26.14,LOW,You have ₹630.32 in unused benefits. Keep track of your available benefits.
+3560246577314524,Sarah,Scott,34216.94,1244.44,583.36,661.08,519,26.1,LOW,You have ₹661.08 in unused benefits. Keep track of your available benefits.
+3565943051129759,David,Thomas,35608.12,1222.8700000000001,584.46,638.41,494,26.06,LOW,You have ₹638.41 in unused benefits. Keep track of your available benefits.
+6011948324228984,Mckenzie,Brooks,37293.18,1226.96,621.77,605.19,530,25.93,LOW,You have ₹605.19 in unused benefits. Keep track of your available benefits.
+213113338379864,Larry,Vaughan,37317.28,1228.26,623.48,604.78,513,25.93,LOW,You have ₹604.78 in unused benefits. Keep track of your available benefits.
+38859492057661,Edward,Sanchez,33132.63,1242.75,582.24,660.51,503,25.87,LOW,You have ₹660.51 in unused benefits. Keep track of your available benefits.
+3537797820923602,Christie,Mendoza,37009.36,1216.85,612.13,604.72,524,25.87,LOW,You have ₹604.72 in unused benefits. Keep track of your available benefits.
+3542162746848552,Bradley,Anderson,34991.04,1156.38,522.78,633.6,521,25.87,LOW,You have ₹633.60 in unused benefits. Keep track of your available benefits.
+4412720572684931,Richard,Marshall,36160.38,1252.12,638.27,613.85,517,25.83,LOW,You have ₹613.85 in unused benefits. Keep track of your available benefits.
+4134456652433447,Lawrence,Ellis,37908.9,1298.73,710.51,588.22,519,25.82,LOW,You have ₹588.22 in unused benefits. Keep track of your available benefits.
+3592325941359225,Ashley,Robinson,36251.340000000004,1203.69,591.93,611.76,505,25.81,LOW,You have ₹611.76 in unused benefits. Keep track of your available benefits.
+2288748891690227,Kathleen,Heath,35990.84,1195.52,589.1,606.42,519,25.69,LOW,You have ₹606.42 in unused benefits. Keep track of your available benefits.
+30360260465747,Jennifer,Garcia,37977.74,1244.81,666.54,578.27,512,25.69,LOW,You have ₹578.27 in unused benefits. Keep track of your available benefits.
+2231186809828225,Katherine,Pennington,35719.01,1282.15,672.13,610.02,538,25.68,LOW,You have ₹610.02 in unused benefits. Keep track of your available benefits.
+6011477612335392,Anthony,Roberts,36324.93,1149.21,551.94,597.27,534,25.63,LOW,You have ₹597.27 in unused benefits. Keep track of your available benefits.
+3534093764340240,Jeremy,White,35878.9,1236.13,635.97,600.16,493,25.58,LOW,You have ₹600.16 in unused benefits. Keep track of your available benefits.
+30570197515105,Vincent,Cain,34828.42,1160.61,546.01,614.6,507,25.57,LOW,You have ₹614.60 in unused benefits. Keep track of your available benefits.
+501828204849,Sandra,Davies,37041.66,1147.52,568.12,579.4,515,25.52,LOW,You have ₹579.40 in unused benefits. Keep track of your available benefits.
+180094608895855,Tammie,Harper,38597.6,1196.07,638.83,557.24,518,25.52,LOW,You have ₹557.24 in unused benefits. Keep track of your available benefits.
+377834944388609,Michael,Jackson,35451.83,1215.33,616.02,599.3100000000001,495,25.48,LOW,You have ₹599.31 in unused benefits. Keep track of your available benefits.
+676292294938,Lisa,Fitzpatrick,36642.28,1198.42,617.1899999999999,581.23,523,25.47,LOW,You have ₹581.23 in unused benefits. Keep track of your available benefits.
+377264520876399,Kara,Miles,36230.07,1241.32,654.3,587.02,520,25.46,LOW,You have ₹587.02 in unused benefits. Keep track of your available benefits.
+3501365119557234,Danielle,Allen,34208.98,1227.71,617.08,610.63,490,25.39,LOW,You have ₹610.63 in unused benefits. Keep track of your available benefits.
+36360452125889,Christopher,Raymond,34022.65,1224.04,614.56,609.48,518,25.34,LOW,You have ₹609.48 in unused benefits. Keep track of your available benefits.
+3565996340207976,Warren,Daniels,35841.84,1098.29,516.2,582.09,538,25.32,LOW,You have ₹582.09 in unused benefits. Keep track of your available benefits.
+4914700582394237,John,Williams,32815.96,1205.21,579.62,625.59,515,25.32,LOW,You have ₹625.59 in unused benefits. Keep track of your available benefits.
+4767265376804500,Jennifer,Conner,36101.73,1232.96,659.02,573.94,552,25.26,LOW,You have ₹573.94 in unused benefits. Keep track of your available benefits.
+6523180720198790,Alan,Taylor,35056.43,1176.74,587.89,588.85,509,25.26,LOW,You have ₹588.85 in unused benefits. Keep track of your available benefits.
+4760122961662,Robert,Jordan,34279.95,1187.95,588.82,599.13,506,25.24,LOW,You have ₹599.13 in unused benefits. Keep track of your available benefits.
+3593399694467427,Douglas,Smith,34512.39,1204.13,608.44,595.69,522,25.24,LOW,You have ₹595.69 in unused benefits. Keep track of your available benefits.
+3576144910346950,Thomas,Payne,36441.87,1196.0,627.8199999999999,568.18,540,25.24,LOW,You have ₹568.18 in unused benefits. Keep track of your available benefits.
+3577663406369449,Cody,Hooper,34158.34,1161.99,562.01,599.98,507,25.23,LOW,You have ₹599.98 in unused benefits. Keep track of your available benefits.
+342360239917375,Gabriella,Jordan,35781.0,1145.67,568.99,576.68,504,25.23,LOW,You have ₹576.68 in unused benefits. Keep track of your available benefits.
+4798937978667559470,Robert,Williams,36883.8,1144.43,584.86,559.57,510,25.21,LOW,You have ₹559.57 in unused benefits. Keep track of your available benefits.
+3557442674264531,Angela,Edwards,39034.92,1034.83,510.52,524.31,483,25.15,LOW,You have ₹524.31 in unused benefits. Keep track of your available benefits.
+3565414434959494,Ryan,Arnold,36121.2,1124.16,560.52,563.64,532,25.12,LOW,You have ₹563.64 in unused benefits. Keep track of your available benefits.
+3530503964418806,David,Nichols,33376.17,1138.65,536.98,601.67,507,25.1,LOW,You have ₹601.67 in unused benefits. Keep track of your available benefits.
+2229824890647120,Walter,Blair,37183.15,1185.17,639.58,545.59,529,25.07,LOW,You have ₹545.59 in unused benefits. Keep track of your available benefits.
+3511058278399773,Briana,Santos,34744.95,1137.68,560.35,577.33,520,25.03,LOW,You have ₹577.33 in unused benefits. Keep track of your available benefits.
+4725673654161314,Alex,White,35739.74,1118.52,555.71,562.81,515,25.03,LOW,You have ₹562.81 in unused benefits. Keep track of your available benefits.
+639077309909,Justin,Carter,32840.17,1182.59,579.33,603.26,505,25.01,LOW,You have ₹603.26 in unused benefits. Keep track of your available benefits.
+573283817795,Amy,Flynn,32073.66,1191.02,577.31,613.71,533,25.01,LOW,You have ₹613.71 in unused benefits. Keep track of your available benefits.
+4807552641361,Kimberly,Castro,35034.9,1174.85,605.86,568.99,510,24.97,LOW,You have ₹568.99 in unused benefits. Keep track of your available benefits.
+180058696935600,Richard,Barnes,39357.9,1056.87,550.43,506.44,481,24.96,LOW,You have ₹506.44 in unused benefits. Keep track of your available benefits.
+3577596616955856,David,Rogers,33648.58,1093.76,506.44,587.32,519,24.95,LOW,You have ₹587.32 in unused benefits. Keep track of your available benefits.
+560881134780,Audrey,Martinez,36423.63,1126.91,580.09,546.82,512,24.94,LOW,You have ₹546.82 in unused benefits. Keep track of your available benefits.
+2274911989136158,Robert,Velazquez,36392.75,1166.6299999999999,621.41,545.22,509,24.91,LOW,You have ₹545.22 in unused benefits. Keep track of your available benefits.
+676308307625,Donald,Evans,36643.34,1137.39,597.96,539.43,519,24.88,LOW,You have ₹539.43 in unused benefits. Keep track of your available benefits.
+379141394109214,Gerald,Anthony,32767.3,1199.13,604.62,594.51,504,24.88,LOW,You have ₹594.51 in unused benefits. Keep track of your available benefits.
+501882822387,Melissa,Phillips,33222.23,1104.43,516.93,587.5,506,24.87,LOW,You have ₹587.50 in unused benefits. Keep track of your available benefits.
+36581538659449,Brandon,Bridges,34185.88,1132.75,560.13,572.62,519,24.85,LOW,You have ₹572.62 in unused benefits. Keep track of your available benefits.
+6011975266774121,Haley,Wagner,31759.77,1159.85,555.85,604.0,525,24.81,LOW,You have ₹604.00 in unused benefits. Keep track of your available benefits.
+639095706599,Kyle,Wilkinson,35815.45,1137.6299999999999,594.03,543.6,538,24.77,LOW,You have ₹543.60 in unused benefits. Keep track of your available benefits.
+4698163635895795,Sharon,Powell,33923.12,1061.42,494.37,567.05,514,24.72,LOW,You have ₹567.05 in unused benefits. Keep track of your available benefits.
+6535328428560433,Michelle,Beck,33690.23,1170.7,602.79,567.91,499,24.69,LOW,You have ₹567.91 in unused benefits. Keep track of your available benefits.
+3540862542587229,Nancy,Roach,34303.02,1109.03,550.97,558.06,525,24.67,LOW,You have ₹558.06 in unused benefits. Keep track of your available benefits.
+371683116218417,Debra,Becker,33838.22,1157.25,600.87,556.38,513,24.56,LOW,You have ₹556.38 in unused benefits. Keep track of your available benefits.
+6011197122270059,Vincent,Ward,34778.45,1084.88,544.8,540.08,515,24.52,LOW,You have ₹540.08 in unused benefits. Keep track of your available benefits.
+4610064888664703,Tammy,Maldonado,36598.72,1014.95,501.82,513.13,475,24.5,LOW,You have ₹513.13 in unused benefits. Keep track of your available benefits.
+4209696857872688515,Sarah,Bell,35513.8,1023.9,495.73,528.17,525,24.5,LOW,You have ₹528.17 in unused benefits. Keep track of your available benefits.
+4158758517677931,Dawn,Cox,35819.57,1084.0,566.19,517.81,516,24.41,LOW,You have ₹517.81 in unused benefits. Keep track of your available benefits.
+4687263141103,Sarah,Cross,35152.98,1074.07,551.54,522.53,521,24.35,LOW,You have ₹522.53 in unused benefits. Keep track of your available benefits.
+2235335206132667,Maria,Rosales,34866.97,1079.14,558.23,520.91,518,24.27,LOW,You have ₹520.91 in unused benefits. Keep track of your available benefits.
+38014427445058,Sonya,Jensen,30856.91,1171.45,592.7,578.75,516,24.27,LOW,You have ₹578.75 in unused benefits. Keep track of your available benefits.
+4179719215697782,Belinda,Jimenez,33607.73,1020.76,485.98,534.78,514,24.21,LOW,You have ₹534.78 in unused benefits. Keep track of your available benefits.
+4874006077381178,Patricia,Russell,33980.38,1072.74,543.78,528.96,516,24.2,LOW,You have ₹528.96 in unused benefits. Keep track of your available benefits.
+4917226033950,Adam,Keller,33310.58,1139.89,602.33,537.56,521,24.19,LOW,You have ₹537.56 in unused benefits. Keep track of your available benefits.
+4605902936394,Vincent,Mueller,32135.52,1120.6399999999999,569.38,551.26,516,24.14,LOW,You have ₹551.26 in unused benefits. Keep track of your available benefits.
+4806443445305,Eric,Patel,34327.1,1041.6299999999999,521.88,519.75,521,24.14,LOW,You have ₹519.75 in unused benefits. Keep track of your available benefits.
+373213026644490,Bobby,Smith,32854.13,1088.08,551.81,536.27,534,24.08,LOW,You have ₹536.27 in unused benefits. Keep track of your available benefits.
+4682744518117239,Gregory,Webster,33708.92,1037.0,517.83,519.17,509,24.01,LOW,You have ₹519.17 in unused benefits. Keep track of your available benefits.
+4756039869079882102,Francisco,Hernandez,31983.1,1095.05,551.34,543.71,536,24.01,LOW,You have ₹543.71 in unused benefits. Keep track of your available benefits.
+348253506557335,Thomas,Gibson,30219.51,1106.58,538.02,568.56,504,24.0,LOW,You have ₹568.56 in unused benefits. Keep track of your available benefits.
+4189814094741,Jason,Farmer,31188.93,1045.28,495.43,549.85,502,23.94,LOW,You have ₹549.85 in unused benefits. Keep track of your available benefits.
+2224100459250597,Sheri,Thomas,33794.5,991.83,482.08,509.75,492,23.9,LOW,You have ₹509.75 in unused benefits. Keep track of your available benefits.
+3541687240161491,Mark,Nguyen,31284.53,1064.25,527.8,536.45,492,23.77,LOW,You have ₹536.45 in unused benefits. Keep track of your available benefits.
+4195832462863385,Victoria,Mcbride,32568.73,1085.47,570.3100000000001,515.16,528,23.73,LOW,You have ₹515.16 in unused benefits. Keep track of your available benefits.
+3582402971899057,Michele,Patrick,29366.85,1071.83,520.24,551.59,506,23.6,LOW,You have ₹551.59 in unused benefits. Keep track of your available benefits.
+30181367542315,Danielle,Walker,31807.3,1021.06,504.57,516.49,523,23.59,LOW,You have ₹516.49 in unused benefits. Keep track of your available benefits.
+3595111028444131,Jeffery,Sanders,32249.83,1084.03,575.84,508.19,511,23.56,LOW,You have ₹508.19 in unused benefits. Keep track of your available benefits.
+213136802746375,Christine,Davis,32916.13,1072.97,576.1899999999999,496.78,480,23.54,LOW,You have ₹496.78 in unused benefits. Keep track of your available benefits.
+4426075337087318654,Kyle,James,31347.49,1033.99,519.53,514.46,501,23.47,LOW,You have ₹514.46 in unused benefits. Keep track of your available benefits.
+30446018552504,Felicia,Thomas,32485.1,994.48,497.26,497.22,532,23.46,LOW,You have ₹497.22 in unused benefits. Keep track of your available benefits.
+30541100351706,Derrick,George,31229.54,1051.84,536.58,515.26,525,23.46,LOW,You have ₹515.26 in unused benefits. Keep track of your available benefits.
+5127412150261034,David,Campbell,33769.65,1012.37,533.83,478.54,516,23.45,LOW,You have ₹478.54 in unused benefits. Keep track of your available benefits.
+5289285402893489,Amanda,Adams,32295.89,959.0,459.44,499.56,511,23.45,LOW,You have ₹499.56 in unused benefits. Keep track of your available benefits.
+4878364946692291,Tina,Alvarez,29987.19,1012.88,482.23,530.65,485,23.43,LOW,You have ₹530.65 in unused benefits. Keep track of your available benefits.
+4972228199573984,Brian,Hogan,31576.46,1002.96,496.04,506.92,499,23.41,LOW,You have ₹506.92 in unused benefits. Keep track of your available benefits.
+30510856607165,Frederick,Robinson,29594.88,987.24,452.4,534.84,526,23.41,LOW,You have ₹534.84 in unused benefits. Keep track of your available benefits.
+346243940647414,Sean,Miller,32232.48,1002.05,504.87,497.18,492,23.41,LOW,You have ₹497.18 in unused benefits. Keep track of your available benefits.
+4824023901222438,Christina,Nelson,30618.18,1040.71,522.48,518.23,509,23.38,LOW,You have ₹518.23 in unused benefits. Keep track of your available benefits.
+571314334723,Lori,Mclean,32200.93,967.99,472.82,495.17,510,23.37,LOW,You have ₹495.17 in unused benefits. Keep track of your available benefits.
+3566373869538620,Steven,Castaneda,33443.91,1018.77,547.73,471.04,502,23.28,LOW,You have ₹471.04 in unused benefits. Keep track of your available benefits.
+30518196150127,Karen,Sullivan,32589.25,1203.09,719.81,483.28,496,23.28,LOW,You have ₹483.28 in unused benefits. Keep track of your available benefits.
+3527063666782582,Amanda,Alexander,30576.82,1019.2,518.87,500.33,501,23.12,LOW,You have ₹500.33 in unused benefits. Keep track of your available benefits.
+4764202053279782,Derek,Jones,32561.28,998.05,530.23,467.82,518,23.06,LOW,You have ₹467.82 in unused benefits. Keep track of your available benefits.
+4462038234743679432,Kimberly,Bush,29663.27,969.86,462.21,507.65,485,23.04,LOW,You have ₹507.65 in unused benefits. Keep track of your available benefits.
+6515067575568369,Kevin,Pena,32056.72,1012.32,539.49,472.83,521,23.03,LOW,You have ₹472.83 in unused benefits. Keep track of your available benefits.
+30357372465631,John,Nichols,31507.27,1005.63,529.64,475.99,524,22.97,LOW,You have ₹475.99 in unused benefits. Keep track of your available benefits.
+60495593109,Randall,Dillon,29523.69,1056.14,554.6,501.54,518,22.93,LOW,You have ₹501.54 in unused benefits. Keep track of your available benefits.
+213186551511454,Cody,Dean,31547.9,1034.11,562.64,471.46999999999997,511,22.91,LOW,You have ₹471.47 in unused benefits. Keep track of your available benefits.
+180040027502291,Mary,Schmidt,28338.52,1077.8,564.97,512.83,491,22.85,LOW,You have ₹512.83 in unused benefits. Keep track of your available benefits.
+6564459919350820,Douglas,Willis,31084.88,983.07,512.17,470.9,518,22.81,LOW,You have ₹470.90 in unused benefits. Keep track of your available benefits.
+3576511691045060,Leah,Garner,29348.44,963.16,469.36,493.8,518,22.78,LOW,You have ₹493.80 in unused benefits. Keep track of your available benefits.
+630412733309,Heather,Stanton,30268.27,998.72,521.13,477.59000000000003,516,22.74,LOW,You have ₹477.59 in unused benefits. Keep track of your available benefits.
+30596478689301,Daniel,Graham,30087.68,971.0,491.15000000000003,479.85,515,22.74,LOW,You have ₹479.85 in unused benefits. Keep track of your available benefits.
+6597248210463122,Kyle,Wright,29106.9,965.31,472.69,492.62,503,22.72,LOW,You have ₹492.62 in unused benefits. Keep track of your available benefits.
+3500165543009955,Ricky,Dunn,29910.82,982.33,503.06,479.27,503,22.69,LOW,You have ₹479.27 in unused benefits. Keep track of your available benefits.
+3536818734263520,Gerald,Frank,30243.03,959.21,491.18,468.03,509,22.6,LOW,You have ₹468.03 in unused benefits. Keep track of your available benefits.
+4110266553600176127,Sandra,Schwartz,30200.97,931.88,465.21,466.67,512,22.57,LOW,You have ₹466.67 in unused benefits. Keep track of your available benefits.
+347612609554823,Robert,James,30542.19,880.88,422.96999999999997,457.91,519,22.52,LOW,You have ₹457.91 in unused benefits. Keep track of your available benefits.
+2714019737356678,Christina,Moore,33364.35,830.51,412.8,417.71,471,22.52,LOW,You have ₹417.71 in unused benefits. Keep track of your available benefits.
+570273151375,Peter,Edwards,29003.12,981.4,503.79,477.61,509,22.49,LOW,You have ₹477.61 in unused benefits. Keep track of your available benefits.
+4228411452607671,Aaron,Stewart,28704.06,881.1,403.5,477.6,537,22.43,LOW,You have ₹477.60 in unused benefits. Keep track of your available benefits.
+3560336828629935,Christopher,White,27785.86,935.42,458.34,477.08,524,22.24,LOW,You have ₹477.08 in unused benefits. Keep track of your available benefits.
+5410056176712193,Jeffrey,Krause,26607.79,949.89,457.65,492.24,490,22.21,LOW,You have ₹492.24 in unused benefits. Keep track of your available benefits.
+30491348102802,Tommy,Dixon,26992.04,955.5,480.84999999999997,474.65,504,22.04,LOW,You have ₹474.65 in unused benefits. Keep track of your available benefits.
+4373370572092720777,Hailey,Rhodes,27836.329999999998,908.4,446.67,461.73,493,22.03,LOW,You have ₹461.73 in unused benefits. Keep track of your available benefits.
+3551512895305309,Erika,Anderson,26266.93,877.57,414.52,463.05,490,21.74,LOW,You have ₹463.05 in unused benefits. Keep track of your available benefits.
+4158008602445,Alicia,Miller,28981.76,891.7,472.75,418.95,526,21.66,LOW,You have ₹418.95 in unused benefits. Keep track of your available benefits.
+180047222886866,Christine,Shaffer,30019.51,914.83,511.03,403.8,496,21.66,LOW,You have ₹403.80 in unused benefits. Keep track of your available benefits.
+2222157926772399,Amy,Garrett,27677.16,844.4,448.88,395.52,510,21.07,LOW,You have ₹395.52 in unused benefits. Keep track of your available benefits.
+60487002085,David,White,25160.11,871.42,446.40999999999997,425.01,496,20.98,LOW,You have ₹425.01 in unused benefits. Keep track of your available benefits.
+30042378430132,Connor,Grant,25032.79,789.67,396.6,393.07,498,20.51,LOW,You have ₹393.07 in unused benefits. Keep track of your available benefits.
+4335531783520911,Amy,Daugherty,22403.39,703.59,348.6,354.99,501,19.45,LOW,You have ₹354.99 in unused benefits. Keep track of your available benefits.
+4593569795412,Chelsea,Silva,8431.93,261.74,108.94,152.8,19,4.78,LOW,You have ₹152.80 in unused benefits. Keep track of your available benefits.
+6011935564104173,Robin,Davis,10437.0,300.4,152.61,147.79,11,4.71,LOW,You have ₹147.79 in unused benefits. Keep track of your available benefits.
+4168696938629925,Kevin,Hawkins,10404.970000000001,300.34,170.01999999999998,130.32,15,4.66,LOW,You have ₹130.32 in unused benefits. Keep track of your available benefits.
+3521260686633367,Robert,Le,9384.03,269.38,145.07,124.31,15,4.37,LOW,You have ₹124.31 in unused benefits. Keep track of your available benefits.
+3543885983111461,Colleen,Morris,8564.29,205.9,60.13,145.76999999999998,11,4.3,LOW,You have ₹145.77 in unused benefits. Keep track of your available benefits.
+4893092478075970,Alex,Singh,8339.69,223.81,82.94,140.87,10,4.14,LOW,You have ₹140.87 in unused benefits. Keep track of your available benefits.
+577891228931,Lisa,Carpenter,8789.74,255.13,131.53,123.6,12,4.09,LOW,You have ₹123.60 in unused benefits. Keep track of your available benefits.
+3562793934111141,Meagan,Edwards,9097.310000000001,243.94,127.98000000000002,115.96000000000001,13,4.09,LOW,You have ₹115.96 in unused benefits. Keep track of your available benefits.
+4629125581019,Brandy,Johnson,8511.91,215.4,89.47,125.93,12,4.07,LOW,You have ₹125.93 in unused benefits. Keep track of your available benefits.
+180040131978916,Rachel,Terrell,8265.83,214.29,80.25,134.04,9,3.98,LOW,You have ₹134.04 in unused benefits. Keep track of your available benefits.
+4659625317833446364,Richard,Moore,8131.43,207.34,92.9,114.44,12,3.83,LOW,You have ₹114.44 in unused benefits. Keep track of your available benefits.
+676179782773,Brittany,Mccarthy,8247.53,213.02,97.08,115.94,11,3.82,LOW,You have ₹115.94 in unused benefits. Keep track of your available benefits.
+3548710338694745,Michael,Rivera,8350.56,198.28,90.12,108.16,12,3.78,LOW,You have ₹108.16 in unused benefits. Keep track of your available benefits.
+5144043920225212,Dakota,Fowler,7068.08,156.07,45.63,110.44,10,3.46,LOW,You have ₹110.44 in unused benefits. Keep track of your available benefits.
+4748866581408,Matthew,Sanchez,7131.84,172.87,67.25,105.62,10,3.41,LOW,You have ₹105.62 in unused benefits. Keep track of your available benefits.
+4204237326785494,Mary,Golden,6751.8099999999995,192.88,92.97,99.91,13,3.4,LOW,You have ₹99.91 in unused benefits. Keep track of your available benefits.
+378262805520186,Jacob,Snow,7229.89,221.83,123.81,98.02,11,3.37,LOW,You have ₹98.02 in unused benefits. Keep track of your available benefits.
+30499715231997,Austin,Phillips,7045.77,209.26,113.9,95.36,12,3.34,LOW,You have ₹95.36 in unused benefits. Keep track of your available benefits.
+501851115094,Sydney,Morales,6467.8099999999995,148.01,56.29,91.72,15,3.33,LOW,You have ₹91.72 in unused benefits. Keep track of your available benefits.
+4076173495454,Bradley,Adkins,7807.280000000001,209.82999999999998,132.06,77.77,12,3.25,LOW,You have ₹77.77 in unused benefits. Keep track of your available benefits.
+345225948700767,Christopher,Wilson,6149.41,170.21,62.53,107.68,10,3.24,LOW,You have ₹107.68 in unused benefits. Keep track of your available benefits.
+6500249000784905,Arthur,Wells,7192.92,172.8,75.95,96.85,9,3.24,LOW,You have ₹96.85 in unused benefits. Keep track of your available benefits.
+6011518448009279,Deanna,Warren,5857.349999999999,191.06,80.79,110.27000000000001,10,3.22,LOW,You have ₹110.27 in unused benefits. Keep track of your available benefits.
+4162872756672112717,Jacqueline,Johnson,6950.25,184.29,90.02,94.27,10,3.21,LOW,You have ₹94.27 in unused benefits. Keep track of your available benefits.
+4669558618943766,Daniel,Hernandez,7323.65,164.9,79.78,85.12,10,3.16,LOW,You have ₹85.12 in unused benefits. Keep track of your available benefits.
+3547336099599450,Larry,Garcia,6462.6,158.7,69.14,89.56,11,3.1,LOW,You have ₹89.56 in unused benefits. Keep track of your available benefits.
+6517779374888867,Jeremy,Nunez,7066.92,193.55,112.66,80.89,11,3.1,LOW,You have ₹80.89 in unused benefits. Keep track of your available benefits.
+4575255480814133,Megan,Hernandez,6038.89,161.32999999999998,58.96,102.37,9,3.09,LOW,You have ₹102.37 in unused benefits. Keep track of your available benefits.
+4457486401506,John,Ross,6263.21,174.46,79.19,95.27,10,3.09,LOW,You have ₹95.27 in unused benefits. Keep track of your available benefits.
+4492677353108006,Ashlee,Long,5764.55,174.37,75.67999999999999,98.69,11,3.08,LOW,You have ₹98.69 in unused benefits. Keep track of your available benefits.
+4844243189971,David,Santiago,5858.01,121.80000000000001,21.84,99.96,10,3.07,LOW,You have ₹99.96 in unused benefits. Keep track of your available benefits.
+676327197445,Benjamin,Beck,6197.95,174.31,73.09,101.22,8,3.06,LOW,You have ₹101.22 in unused benefits. Keep track of your available benefits.
+340214844585279,Brenda,Norris,5767.01,151.48,56.260000000000005,95.22,11,3.04,LOW,You have ₹95.22 in unused benefits. Keep track of your available benefits.
+3576207763781753,Randy,Warner,5362.9,166.32,60.86,105.46,9,3.0,LOW,You have ₹105.46 in unused benefits. Keep track of your available benefits.
+3501285649323933,David,Peterson,5523.45,129.07999999999998,26.93,102.15,9,2.98,LOW,You have ₹102.15 in unused benefits. Keep track of your available benefits.
+3590946339258737,Juan,West,6271.37,157.53,69.07,88.46000000000001,9,2.94,LOW,You have ₹88.46 in unused benefits. Keep track of your available benefits.
+180038493344495,Savannah,Clark,6697.65,144.62,68.65,75.97,10,2.9,LOW,You have ₹75.97 in unused benefits. Keep track of your available benefits.
+3535211949888417,Diana,Rodgers,6867.84,148.53,73.09,75.44,8,2.83,LOW,You have ₹75.44 in unused benefits. Keep track of your available benefits.
+2295963260374698,Tammy,Mathews,6807.75,141.7,75.14,66.56,10,2.79,LOW,You have ₹66.56 in unused benefits. Keep track of your available benefits.
+4180192513916047166,Brian,Ray,5113.92,146.53,60.32,86.21,11,2.78,LOW,You have ₹86.21 in unused benefits. Keep track of your available benefits.
+349813394357327,Susan,Garcia,6737.85,160.12,91.94999999999999,68.17,8,2.7,LOW,You have ₹68.17 in unused benefits. Keep track of your available benefits.
+503886119844,Cameron,Johns,6319.63,174.59,104.01,70.58,9,2.7,LOW,You have ₹70.58 in unused benefits. Keep track of your available benefits.
+3546436741611231,Julie,Vasquez,5098.57,132.31,60.22,72.09,12,2.63,LOW,You have ₹72.09 in unused benefits. Keep track of your available benefits.
+3524485462198080,Dennis,Jones,5342.77,157.0,85.0,72.0,11,2.63,LOW,You have ₹72.00 in unused benefits. Keep track of your available benefits.
+6011099828110011,Christine,Jones,4490.06,153.86,70.11,83.75,9,2.52,LOW,You have ₹83.75 in unused benefits. Keep track of your available benefits.
+4257110907449569602,Ryan,Anderson,4693.06,125.9,52.08,73.82,10,2.47,LOW,You have ₹73.82 in unused benefits. Keep track of your available benefits.
+6011732631674654,Christina,Norris,5671.95,107.32,38.53,68.79,7,2.45,LOW,You have ₹68.79 in unused benefits. Keep track of your available benefits.
+3542826960473004,Eric,Dunn,4976.26,130.51,63.94,66.57000000000001,10,2.43,LOW,You have ₹66.57 in unused benefits. Keep track of your available benefits.
+2716017661090253,Jessica,Rodgers,5314.88,136.63,69.24000000000001,67.39,8,2.41,LOW,You have ₹67.39 in unused benefits. Keep track of your available benefits.
+501818133297,Juan,Price,4946.54,167.29,94.71000000000001,72.58,8,2.41,LOW,You have ₹72.58 in unused benefits. Keep track of your available benefits.
+6577777028615915,Kelly,Lawrence,6121.54,144.79,86.72,58.07,7,2.39,LOW,You have ₹58.07 in unused benefits. Keep track of your available benefits.
+4481172224716138389,Jennifer,Johnson,4715.7300000000005,130.89,56.95,73.94,8,2.38,LOW,You have ₹73.94 in unused benefits. Keep track of your available benefits.
+4598025465633,Christopher,Contreras,4404.16,149.16,77.00999999999999,72.15,9,2.34,LOW,You have ₹72.15 in unused benefits. Keep track of your available benefits.
+5301645381939419,Joe,Allen,4175.17,150.01,83.46,66.55,11,2.32,LOW,You have ₹66.55 in unused benefits. Keep track of your available benefits.
+6011826317034777,Christine,Johnson,4630.4400000000005,121.47,55.55,65.92,9,2.3,LOW,You have ₹65.92 in unused benefits. Keep track of your available benefits.
+4243521033756702612,Jose,Jones,4944.02,158.57999999999998,98.05,60.53,9,2.29,LOW,You have ₹60.53 in unused benefits. Keep track of your available benefits.
+3529788038921264,Samuel,Sellers,4788.19,151.55,92.27,59.28,10,2.29,LOW,You have ₹59.28 in unused benefits. Keep track of your available benefits.
+38534201672254,James,Taylor,4908.57,138.53,77.96,60.57,9,2.28,LOW,You have ₹60.57 in unused benefits. Keep track of your available benefits.
+4318414072191879,Jerry,Parker,3588.5,109.89,37.839999999999996,72.05,9,2.18,LOW,You have ₹72.05 in unused benefits. Keep track of your available benefits.
+3528040995648998,Traci,Bridges,5007.6,112.93,70.34,42.589999999999996,11,2.15,LOW,You have ₹42.59 in unused benefits. Keep track of your available benefits.
+4911818930706644725,Jeremy,Chavez,4817.48,152.82999999999998,105.63,47.2,9,2.07,LOW,You have ₹47.20 in unused benefits. Keep track of your available benefits.
+4457136361520330110,Emily,Strong,2444.53,106.72,24.81,81.91,8,2.04,LOW,You have ₹81.91 in unused benefits. Keep track of your available benefits.
+2287277963630565,Calvin,Molina,4539.62,118.72,72.94,45.78,9,2.0,LOW,You have ₹45.78 in unused benefits. Keep track of your available benefits.
+4225628813173670,Rachel,Johnson,3830.65,134.56,72.75,61.809999999999995,7,1.98,LOW,You have ₹61.81 in unused benefits. Keep track of your available benefits.
+501894933032,Angelica,Lopez,3741.75,101.55,39.24,62.31,7,1.97,LOW,You have ₹62.31 in unused benefits. Keep track of your available benefits.
+4714017207228610634,Rachel,Johnson,4900.65,83.94,42.83,41.11,7,1.91,LOW,You have ₹41.11 in unused benefits. Keep track of your available benefits.
+4157213332670159,Bryan,Gill,4831.61,108.33,72.85000000000001,35.48,8,1.86,LOW,You have ₹35.48 in unused benefits. Keep track of your available benefits.
+4975457191020,Danielle,Schaefer,4008.75,99.43,52.54,46.89,7,1.81,LOW,You have ₹46.89 in unused benefits. Keep track of your available benefits.
+3545578418030657,Cody,Blake,3595.25,75.67,31.55,44.12,7,1.69,LOW,You have ₹44.12 in unused benefits. Keep track of your available benefits.
+38817501916673,Molly,Marshall,3023.4,80.78,41.53,39.25,8,1.55,LOW,You have ₹39.25 in unused benefits. Keep track of your available benefits.
+375623337201129,Karen,Brewer,3273.02,95.89,68.16,27.73,10,1.54,LOW,You have ₹27.73 in unused benefits. Keep track of your available benefits.
+180097223252063,Samantha,Ramirez,3203.73,90.67,52.370000000000005,38.300000000000004,7,1.53,LOW,You have ₹38.30 in unused benefits. Keep track of your available benefits.
+340187018810220,Misty,Hart,1496.1,74.37,24.82,49.55,7,1.34,LOW,You have ₹49.55 in unused benefits. Keep track of your available benefits.
+4734310647841293,Mark,Pennington,2494.25,69.11,44.72,24.39,7,1.19,LOW,You have ₹24.39 in unused benefits. Keep track of your available benefits.
+3554421171166228,Phyllis,Powell,1348.53,68.64,34.42,34.22,8,1.15,LOW,You have ₹34.22 in unused benefits. Keep track of your available benefits.

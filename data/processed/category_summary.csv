@@ -1,0 +1,15 @@
+category,benefit_name,eligible_benefit,benefit_used,unclaimed_benefit,transaction_count,utilization_rate,underutilization_rate
+grocery_pos,Grocery Cashback,723049.24,362139.16,360910.08,123638,50.08,49.92
+food_dining,Dining Cashback,467259.91,233792.86,233467.05,91461,50.03,49.97
+shopping_net,Online Shopping Rewards,258753.06,129193.6,129559.46,97543,49.93,50.07
+gas_transport,Fuel Cashback,250551.6,125467.81,125083.79,131659,50.08,49.92
+entertainment,Entertainment Offer,241466.09,120330.95,121135.14,94014,49.83,50.17
+travel,Travel Benefits,225839.03,113570.89,112268.14,40507,50.29,49.71
+shopping_pos,Shopping Rewards,186157.83,92652.82,93505.01,116672,49.77,50.23
+home,Home Improvement Offer,143478.74,71826.09,71652.65,123115,50.06,49.94
+health_fitness,Health & Wellness Offer,139593.33,69636.45,69956.88,85879,49.89,50.11
+kids_pets,Family Benefits,130074.74,65142.55,64932.19,113035,50.08,49.92
+grocery_net,Online Grocery Cashback,121974.51,61111.2,60863.31,45452,50.1,49.9
+personal_care,Personal Care Offer,87069.05,43603.44,43465.61,90758,50.08,49.92
+misc_net,General Rewards,51175.52,25886.23,25289.29,63287,50.58,49.42
+misc_pos,General Rewards,50095.99,24920.12,25175.87,79655,49.74,50.26
